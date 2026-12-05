@@ -48,7 +48,16 @@ const sistemas = [
         descricao: "Sistema especializado para pintores e empresas de pintura: cálculo de metragem, orçamento de materiais, cronograma e recibos.",
         preco: "R$ 220,00 (Licença Única)",
         video: "videos/Apresentacao_Pro_Pintura.mp4"
-    }
+    },
+      {
+    nome: "Sistema de Cosméticos & Perfumaria",
+    categoria: "comercio",
+    categoriaNome: "Comércio",
+    descricao: "Controle completo de vendas, estoque de produtos, clientes e relatórios financeiros para lojas de cosméticos.",
+    preco: "R$ 220,00 (Licença Única)",
+    video: "videos/sistema-Cosmeticos.mp4.mp4"
+  }
+
 ];
 function montarLinkWhats(texto) {
     return "https://wa.me" + numeroWhatsApp + "?text=" + encodeURIComponent(texto);
