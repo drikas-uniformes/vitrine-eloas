@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b1120;
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a, #090d16);
+    border-bottom: 3px solid #ef4444;
+    text-align: center;
+    padding: 2.5rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #38bdf8;
+    letter-spacing: 1px;
+    margin-bottom: 0.4rem;
+}
+
+header p {
+    font-size: 1.05rem;
+    color: #cbd5e1;
+}
+
+/* Estilo do Painel Administrativo */
+.oculto {
+    display: none !important;
+}
+
+.admin-box {
+    max-width: 700px;
+    width: 92%;
+    margin: 0 auto 2rem;
+    background: #1e293b;
+    border: 2px solid #38bdf8;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.admin-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.2rem;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 0.8rem;
+}
+
+.admin-topo h2 {
+    font-size: 1.2rem;
+    color: #38bdf8;
+}
+
+.btn-fechar {
+    background: #ef4444;
+    color: #fff;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.campo-grupo {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.campo-grupo label {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+}
+
+.campo-grupo input,
+.campo-grupo select,
+.campo-grupo textarea {
+    background: #0f172a;
+    border: 1px solid #334155;
+    color: #fff;
+    padding: 0.65rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.campo-grupo small {
+    color: #94a3b8;
+    font-size: 0.78rem;
+    margin-top: 0.3rem;
+}
+
+.btn-salvar {
+    width: 100%;
+    background: #0284c7;
+    color: #fff;
+    border: none;
+    padding: 0.9rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-salvar:hover {
+    background: #0369a1;
+}
+
+.btn-excluir {
+    background: #ef4444;
+    color: #fff;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 0.6rem;
+    width: 100%;
+}
+
+/* Filtros e Vitrine */
+.filtros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+    padding: 0 1rem;
+}
+
+.btn-filtro {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    padding: 0.55rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-filtro:hover,
+.btn-filtro.ativo {
+    background-color: #0284c7;
+    color: #fff;
+    border-color: #0284c7;
+}
+
+#vitrine {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1rem 4rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 1.8rem;
+    flex: 1;
+}
+
+.sistema-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: radial-gradient(circle, #1e293b 0%, #090d16 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #334155;
+}
+
+.video-placeholder {
+    position: absolute;
+    color: #64748b;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    padding: 1rem;
+    pointer-events: none;
+}
+
+.video-container video {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.sistema-info {
+    padding: 1.4rem;
+}
+
+.tag-categoria {
+    display: inline-block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    margin-bottom: 0.6rem;
+    font-weight: bold;
+}
+
+.sistema-info h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #fff;
+}
+
+.sistema-info p {
+    font-size: 0.92rem;
+    color: #94a3b8;
+    line-height: 1.45;
+    margin-bottom: 1.2rem;
+}
+
+.preco {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: bold;
+    color: #4ade80;
+    margin-bottom: 1rem;
+}
+
+.btn-whatsapp {
+    display: block;
+    text-align: center;
+    background-color: #25d366;
+    color: #052e16;
+    text-decoration: none;
+    padding: 0.85rem;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #22c55e;
+}
+
+footer {
+    background-color: #090d16;
+    border-top: 1px solid #1e293b;
+    text-align: center;
+    padding: 2rem 1rem 5rem;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.footer-detalhe {
+    margin-top: 0.4rem;
+    font-size: 0.82rem;
+    color: #64748b;
+}
+
+.btn-admin-link {
+    margin-top: 1rem;
+    background: transparent;
+    border: 1px solid #334155;
+    color: #64748b;
+    padding: 0.3rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.btn-admin-link:hover {
+    color: #cbd5e1;
+    border-color: #64748b;
+}
+
+.whats-flutuante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: #052e16;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 0.9rem 1.3rem;
+    border-radius: 50px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    transition: transform 0.2s;
+}
+
+.whats-flutuante:hover {
+    transform: scale(1.05);
+}

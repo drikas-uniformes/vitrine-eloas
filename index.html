@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELOA'S SOLUTIONS | Sistemas de Gestão & Ordem de Serviço</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>ELOA'S SOLUTIONS</h1>
+        <p>Sistemas de Gestão & Ordem de Serviço para PC — Sem Mensalidade</p>
+    </header>
+
+    <section id="painel-admin" class="admin-box oculto">
+        <div class="admin-topo">
+            <h2>⚙️ Gerenciar Vitrine (Adicionar, Editar Preço ou Excluir)</h2>
+            <button onclick="fecharAdmin()" class="btn-fechar">Fechar Painel</button>
+        </div>
+
+        <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
+            💡 Role para baixo nos cards abaixo para <strong>Editar Preços</strong> ou <strong>Excluir</strong> sistemas existentes, ou preencha abaixo para adicionar um novo:
+        </p>
+
+        <form id="form-sistema" onsubmit="adicionarSistema(event)">
+            <div class="campo-grupo">
+                <label>1. Escolha o Vídeo da pasta "videos":</label>
+                <select id="select-video-pasta" onchange="preencherNomePeloVideo()" required>
+                    <option value="">-- Selecione um vídeo da pasta --</option>
+                </select>
+            </div>
+
+            <div class="campo-grupo">
+                <label>2. Nome do Sistema:</label>
+                <input type="text" id="novo-nome" placeholder="Nome que vai aparecer no card..." required>
+            </div>
+
+            <div class="campo-linha">
+                <div class="campo-grupo">
+                    <label>3. Categoria:</label>
+                    <select id="nova-categoria">
+                        <option value="os">Ordem de Serviço</option>
+                        <option value="igreja">Igrejas</option>
+                        <option value="comercio">Comércio</option>
+                        <option value="agendamento">Agendamentos</option>
+                    </select>
+                </div>
+
+                <div class="campo-grupo">
+                    <label>4. Preço:</label>
+                    <input type="text" id="novo-preco" placeholder="Ex: R$ 189,00 (Licença Única)" required>
+                </div>
+            </div>
+
+            <div class="campo-grupo">
+                <label>5. Descrição curta:</label>
+                <textarea id="nova-descricao" rows="2" placeholder="O que esse programa faz..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-salvar">+ Adicionar na Vitrine e Salvar</button>
+        </form>
+    </section>
+
+    <nav class="filtros">
+        <button class="btn-filtro ativo" onclick="filtrar('todos', this)">Todos os Sistemas</button>
+        <button class="btn-filtro" onclick="filtrar('os', this)">Ordem de Serviço</button>
+        <button class="btn-filtro" onclick="filtrar('igreja', this)">Igrejas</button>
+        <button class="btn-filtro" onclick="filtrar('comercio', this)">Comércio</button>
+        <button class="btn-filtro" onclick="filtrar('agendamento', this)">Agendamentos</button>
+    </nav>
+
+    <main id="vitrine"></main>
+
+    <footer>
+        <p><strong>ELOA'S SOLUTIONS</strong> — Desenvolvimento de Sistemas para Computador</p>
+        <p class="footer-detalhe">Envio imediato • Suporte na instalação • Atendimento direto via WhatsApp</p>
+        <button onclick="abrirAdmin()" class="btn-admin-link">⚙️ Gerenciar Vitrine</button>
+    </footer>
+
+    <a id="whats-flutuante" href="https://whatsapp.com" class="whats-flutuante" target="_blank">
+        💬 Dúvidas? Fale comigo
+    </a>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
