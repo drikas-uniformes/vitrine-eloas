@@ -9,6 +9,15 @@ const sistemas = [
         preco: "R$ 220,00 (Licença Única)",
         video: "videos/assistencia-games.mp4"
     },
+        {
+        nome: "Sistema de Gestão & PDV - Loja de Roupas",
+        categoria: "comercio",
+        categoriaNome: "Comércio",
+        descricao: "Sistema completo para Loja de Roupas em Dark Blue: PDV com leitor de código de barras, QR Code PIX na tela, cupom fiscal/térmico, etiquetas EAN-13, grade Masculino/Feminino, trocas com vale-crédito, comissão de vendedores e backup USB.",
+        preco: "R$ 220,00 (Licença Única)",
+        video: "videos/video_demonstracao_loja.mp4"
+    },
+
     {
         nome: "Gestão Eclesiástica - Eloa's Soluções",
         categoria: "igreja",
