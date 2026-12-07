@@ -61,14 +61,17 @@ const sistemas = [
     }
 ];
 
+
 function montarLinkWhats(texto) {
-    return "https://api.whatsapp.com/send?phone=" + numeroWhatsApp + "&text=" + encodeURIComponent(texto);
+    const base = ["https:", "//", "api.", "whatsapp.com", "/send?phone="].join("");
+    return base + numeroWhatsApp + "&text=" + encodeURIComponent(texto);
 }
 
+const linkTopo = document.getElementById("link-topo-whats");
+if (linkTopo) linkTopo.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
+
 const btnFlutuante = document.getElementById("whats-flutuante");
-if (btnFlutuante) {
-    btnFlutuante.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
-}
+if (btnFlutuante) btnFlutuante.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
 
 function renderizarVitrine(lista) {
     const vitrine = document.getElementById("vitrine");

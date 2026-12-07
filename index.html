@@ -10,55 +10,19 @@
     <header>
         <h1>ELOA'S SOLUTIONS</h1>
         <p>Sistemas de Gestão & Ordem de Serviço para PC — Sem Mensalidade</p>
+        <p style="margin-top: 8px; font-size: 1.05rem; font-weight: bold; color: #38bdf8;">
+            📱 WhatsApp Business:
+            <a id="link-topo-whats" href="#" target="_blank" style="color: #22c55e; text-decoration: none;">
+                (47) 99778-8107
+            </a>
+        </p>
     </header>
 
     <section id="painel-admin" class="admin-box oculto">
         <div class="admin-topo">
-            <h2>⚙️ Gerenciar Vitrine (Adicionar, Editar Preço ou Excluir)</h2>
+            <h2>⚙️ Gerenciar Vitrine</h2>
             <button onclick="fecharAdmin()" class="btn-fechar">Fechar Painel</button>
         </div>
-
-        <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
-            💡 Role para baixo nos cards abaixo para <strong>Editar Preços</strong> ou <strong>Excluir</strong> sistemas existentes, ou preencha abaixo para adicionar um novo:
-        </p>
-
-        <form id="form-sistema" onsubmit="adicionarSistema(event)">
-            <div class="campo-grupo">
-                <label>1. Escolha o Vídeo da pasta "videos":</label>
-                <select id="select-video-pasta" onchange="preencherNomePeloVideo()" required>
-                    <option value="">-- Selecione um vídeo da pasta --</option>
-                </select>
-            </div>
-
-            <div class="campo-grupo">
-                <label>2. Nome do Sistema:</label>
-                <input type="text" id="novo-nome" placeholder="Nome que vai aparecer no card..." required>
-            </div>
-
-            <div class="campo-linha">
-                <div class="campo-grupo">
-                    <label>3. Categoria:</label>
-                    <select id="nova-categoria">
-                        <option value="os">Ordem de Serviço</option>
-                        <option value="igreja">Igrejas</option>
-                        <option value="comercio">Comércio</option>
-                        <option value="agendamento">Agendamentos</option>
-                    </select>
-                </div>
-
-                <div class="campo-grupo">
-                    <label>4. Preço:</label>
-                    <input type="text" id="novo-preco" placeholder="Ex: R$ 189,00 (Licença Única)" required>
-                </div>
-            </div>
-
-            <div class="campo-grupo">
-                <label>5. Descrição curta:</label>
-                <textarea id="nova-descricao" rows="2" placeholder="O que esse programa faz..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn-salvar">+ Adicionar na Vitrine e Salvar</button>
-        </form>
     </section>
 
     <nav class="filtros">
@@ -73,15 +37,15 @@
 
     <footer>
         <p><strong>ELOA'S SOLUTIONS</strong> — Desenvolvimento de Sistemas para Computador</p>
-        <p class="footer-detalhe">Envio imediato • Suporte na instalação • Atendimento direto via WhatsApp</p>
+        <p class="footer-detalhe">Envio imediato • Suporte na instalação • Atendimento direto via WhatsApp Business: (47) 99778-8107</p>
         <button onclick="abrirAdmin()" class="btn-admin-link">⚙️ Gerenciar Vitrine</button>
     </footer>
 
-    <a id="whats-flutuante" href="https://whatsapp.com" class="whats-flutuante" target="_blank">
+    <a id="whats-flutuante" href="#" class="whats-flutuante" target="_blank">
         💬 Dúvidas? Fale comigo
     </a>
 
-    <script src="js/app.js"></script>
-    <script src="js/contador.js"></script>
+    <script src="js/script.js?v=200"></script>
+    <script src="js/contador.js?v=200"></script>
 </body>
 </html>
