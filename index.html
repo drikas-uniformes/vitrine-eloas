@@ -10,7 +10,14 @@
     <header>
         <h1>ELOA'S SOLUTIONS</h1>
         <p>Sistemas de Gestão & Ordem de Serviço para PC — Sem Mensalidade</p>
+        <p style="margin-top: 8px; font-size: 1.05rem; font-weight: bold; color: #38bdf8;">
+            📱 WhatsApp Business:
+            <a href="https://whatsapp.com" target="_blank" style="color: #22c55e; text-decoration: none;">
+                (47) 99778-8107
+            </a>
+        </p>
     </header>
+
 
     <section id="painel-admin" class="admin-box oculto">
         <div class="admin-topo">
@@ -19,7 +26,7 @@
         </div>
 
         <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
-            💡 Selecione um vídeo <strong>.mp4</strong> do seu computador para publicar direto na vitrine online, ou role para baixo para <strong>Editar Preços</strong> e <strong>Excluir</strong> cards existentes:
+            💡 Selecione um vídeo <strong>.mp4</strong> do seu computador para publicar direto na vitrine, ou role para baixo para <strong>Editar Preços</strong> e <strong>Excluir</strong> cards existentes:
         </p>
 
         <form id="form-sistema" onsubmit="adicionarSistema(event)">
@@ -55,7 +62,7 @@
                 <textarea id="nova-descricao" rows="2" placeholder="O que esse programa faz..." required></textarea>
             </div>
 
-            <button type="submit" id="btn-submit-vitrine" class="btn-salvar">+ Enviar Vídeo, Salvar e Publicar na Vitrine Online</button>
+            <button type="submit" id="btn-submit-vitrine" class="btn-salvar">+ Enviar Vídeo e Salvar na Vitrine</button>
         </form>
     </section>
 
@@ -67,21 +74,19 @@
         <button class="btn-filtro" onclick="filtrar('agendamento', this)">Agendamentos</button>
     </nav>
 
+
     <main id="vitrine"></main>
 
     <footer>
         <p><strong>ELOA'S SOLUTIONS</strong> — Desenvolvimento de Sistemas para Computador</p>
-        <p class="footer-detalhe">Envio imediato • Suporte na instalação • Atendimento direto via WhatsApp</p>
+        <p class="footer-detalhe">Envio imediato • Suporte na instalação • Atendimento direto via WhatsApp Business: (47) 99778-8107</p>
         <button onclick="abrirAdmin()" class="btn-admin-link">⚙️ Gerenciar Vitrine</button>
     </footer>
 
-    <a id="whats-flutuante" href="https://wa.me" class="whats-flutuante" target="_blank">
+    <a id="whats-flutuante" href="https://whatsapp.com" class="whats-flutuante" target="_blank">
         💬 Dúvidas? Fale comigo
     </a>
 
-    <script src="js/videos_disponiveis.js"></script>
-    <script src="js/dados_salvos.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/script.js"></script>
+    <script src="js/script.js?v=5"></script>
 </body>
 </html>

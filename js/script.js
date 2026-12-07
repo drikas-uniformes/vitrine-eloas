@@ -68,13 +68,15 @@ let sistemas = (typeof sistemasSalvosNoArquivo !== "undefined" && Array.isArray(
 
 function montarLinkWhats(textoMensagem) {
     const msgCodificada = encodeURIComponent(textoMensagem);
-    return "https://wa.me" + numeroWhatsApp + "?text=" + msgCodificada;
+    return "https://whatsapp.com" + numeroWhatsApp + "&text=" + msgCodificada;
 }
 
 const btnFlutuante = document.getElementById("whats-flutuante");
 if (btnFlutuante) {
     btnFlutuante.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
 }
+
+
 function salvarDadosNoArquivo() {
     return fetch("/salvar", {
         method: "POST",
@@ -134,6 +136,8 @@ function filtrar(categoria, botaoClicado) {
         renderizarVitrine(filtrados);
     }
 }
+
+
 function preencherNomePeloArquivo() {
     const input = document.getElementById("input-arquivo-video");
     const campoNome = document.getElementById("novo-nome");
