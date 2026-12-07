@@ -1,9 +1,8 @@
 const numeroWhatsApp = "5547997788107";
 const senhaAdmin = "207798";
-
 let modoAdminAtivo = false;
 
-const sistemasPadrao = [
+const sistemas = [
     {
         nome: "Sistema de Gestão & PDV - Loja de Roupas",
         categoria: "comercio",
@@ -62,13 +61,8 @@ const sistemasPadrao = [
     }
 ];
 
-let sistemas = (typeof sistemasSalvosNoArquivo !== "undefined" && Array.isArray(sistemasSalvosNoArquivo) && sistemasSalvosNoArquivo.length > 0)
-    ? sistemasSalvosNoArquivo
-    : sistemasPadrao;
-
-function montarLinkWhats(textoMensagem) {
-    const msgCodificada = encodeURIComponent(textoMensagem);
-    return "https://whatsapp.com" + numeroWhatsApp + "&text=" + msgCodificada;
+function montarLinkWhats(texto) {
+    return "https://api.whatsapp.com/send?phone=" + numeroWhatsApp + "&text=" + encodeURIComponent(texto);
 }
 
 const btnFlutuante = document.getElementById("whats-flutuante");
@@ -76,84 +70,36 @@ if (btnFlutuante) {
     btnFlutuante.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
 }
 
-
-function salvarDadosNoArquivo() {
-    return fetch("/salvar", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(sistemas)
-    }).catch(function() {});
-}
-
 function renderizarVitrine(lista) {
     const vitrine = document.getElementById("vitrine");
+    if (!vitrine) return;
     vitrine.innerHTML = "";
-
     for (let i = 0; i < lista.length; i++) {
         const item = lista[i];
         const linkWhats = montarLinkWhats("Olá! Tenho interesse no sistema " + item.nome + " (" + item.preco + ") da Eloa's Solutions.");
-
         let botoesAdmin = "";
         if (modoAdminAtivo) {
-            botoesAdmin =
-                '<div style="display:flex; gap:8px; margin-top:12px; border-top:1px solid #334155; padding-top:10px;">' +
-                    '<button onclick="editarSistema(' + i + ')" style="flex:1; background:#f59e0b; color:#000; border:none; padding:10px; border-radius:6px; font-weight:bold; cursor:pointer;">✏️ Editar Preço</button>' +
-                    '<button onclick="removerSistema(' + i + ')" class="btn-excluir" style="flex:1; margin-top:0; padding:10px;">🗑️ Excluir</button>' +
-                '</div>';
+            botoesAdmin = '<div style="display:flex; gap:8px; margin-top:12px; border-top:1px solid #334155; padding-top:10px;"><button onclick="editarSistema(' + i + ')" style="flex:1; background:#f59e0b; color:#000; border:none; padding:10px; border-radius:6px; font-weight:bold; cursor:pointer;">✏️ Editar Preço</button><button onclick="removerSistema(' + i + ')" class="btn-excluir" style="flex:1; margin-top:0; padding:10px;">🗑️ Excluir</button></div>';
         }
-
-        vitrine.innerHTML +=
-            '<div class="sistema-card">' +
-                '<div class="video-container">' +
-                    '<video controls preload="metadata" playsinline>' +
-                        '<source src="' + item.video + '" type="video/mp4">' +
-                    '</video>' +
-                '</div>' +
-                '<div class="sistema-info">' +
-                    '<span class="tag-categoria">' + item.categoriaNome + '</span>' +
-                    '<h2>' + item.nome + '</h2>' +
-                    '<p>' + item.descricao + '</p>' +
-                    '<span class="preco">' + item.preco + '</span>' +
-                    '<a href="' + linkWhats + '" target="_blank" class="btn-whatsapp">Tratar direto comigo no WhatsApp</a>' +
-                    botoesAdmin +
-                '</div>' +
-            '</div>';
+        vitrine.innerHTML += '<div class="sistema-card"><div class="video-container"><video controls preload="metadata" playsinline><source src="' + item.video + '" type="video/mp4"></video></div><div class="sistema-info"><span class="tag-categoria">' + item.categoriaNome + '</span><h2>' + item.nome + '</h2><p>' + item.descricao + '</p><span class="preco">' + item.preco + '</span><a href="' + linkWhats + '" target="_blank" class="btn-whatsapp">Tratar direto comigo no WhatsApp</a>' + botoesAdmin + '</div></div>';
     }
 }
 
 function filtrar(categoria, botaoClicado) {
-    document.querySelectorAll(".btn-filtro").forEach(function(btn) {
-        btn.classList.remove("ativo");
-    });
+    document.querySelectorAll(".btn-filtro").forEach(function(btn) { btn.classList.remove("ativo"); });
     botaoClicado.classList.add("ativo");
-
-    if (categoria === "todos") {
-        renderizarVitrine(sistemas);
-    } else {
-        const filtrados = sistemas.filter(function(item) {
-            return item.categoria === categoria;
-        });
-        renderizarVitrine(filtrados);
-    }
-}
-
-
-function preencherNomePeloArquivo() {
-    const input = document.getElementById("input-arquivo-video");
-    const campoNome = document.getElementById("novo-nome");
-    if (input && input.files && input.files[0]) {
-        campoNome.value = input.files[0].name.replace(/\.mp4$/i, "").replace(/[_-]+/g, " ");
-    }
+    if (categoria === "todos") renderizarVitrine(sistemas);
+    else renderizarVitrine(sistemas.filter(function(item) { return item.categoria === categoria; }));
 }
 
 function abrirAdmin() {
-    const senhaDigitada = prompt("Área Restrita — Digite sua senha:");
-    if (senhaDigitada === senhaAdmin) {
+    const s = prompt("Área Restrita — Digite sua senha:");
+    if (s === senhaAdmin) {
         modoAdminAtivo = true;
         document.getElementById("painel-admin").classList.remove("oculto");
         window.scrollTo({ top: 0, behavior: "smooth" });
         renderizarVitrine(sistemas);
-    } else if (senhaDigitada !== null) {
+    } else if (s !== null) {
         alert("Senha incorreta!");
     }
 }
@@ -164,64 +110,17 @@ function fecharAdmin() {
     renderizarVitrine(sistemas);
 }
 
-async function adicionarSistema(event) {
-    event.preventDefault();
-    const inputArquivo = document.getElementById("input-arquivo-video");
-    if (!inputArquivo || !inputArquivo.files || !inputArquivo.files[0]) {
-        alert("Selecione um arquivo de vídeo (.mp4) do seu computador!");
-        return;
+function editarSistema(index) {
+    const novoPreco = prompt("Novo preço para '" + sistemas[index].nome + "':", sistemas[index].preco);
+    if (novoPreco !== null && novoPreco.trim() !== "") {
+        sistemas[index].preco = novoPreco.trim();
+        renderizarVitrine(sistemas);
     }
-
-    const arquivo = inputArquivo.files[0];
-    const selectCat = document.getElementById("nova-categoria");
-    const nomeSeguro = arquivo.name.replace(/\s+/g, "_");
-
-    try {
-        await fetch("/upload_video?nome=" + encodeURIComponent(nomeSeguro), {
-            method: "POST",
-            body: arquivo
-        });
-    } catch (e) {}
-
-    const novoItem = {
-        nome: document.getElementById("novo-nome").value,
-        categoria: selectCat.value,
-        categoriaNome: selectCat.options[selectCat.selectedIndex].text,
-        descricao: document.getElementById("nova-descricao").value,
-        preco: document.getElementById("novo-preco").value,
-        video: "videos/" + nomeSeguro
-    };
-
-    sistemas.unshift(novoItem);
-    await salvarDadosNoArquivo();
-    renderizarVitrine(sistemas);
-    document.getElementById("form-sistema").reset();
-    alert("Sistema adicionado e salvo!");
 }
 
-async function editarSistema(index) {
-    const item = sistemas[index];
-    const novoPreco = prompt("Digite o novo preço para '" + item.nome + "':", item.preco);
-    if (novoPreco === null) return;
-
-    const novoNome = prompt("Nome do sistema:", item.nome);
-    if (novoNome === null) return;
-
-    const novaDescricao = prompt("Descrição do sistema:", item.descricao);
-    if (novaDescricao === null) return;
-
-    sistemas[index].preco = novoPreco;
-    sistemas[index].nome = novoNome;
-    sistemas[index].descricao = novaDescricao;
-
-    await salvarDadosNoArquivo();
-    renderizarVitrine(sistemas);
-}
-
-async function removerSistema(index) {
-    if (confirm("Tem certeza que deseja excluir '" + sistemas[index].nome + "' da vitrine?")) {
+function removerSistema(index) {
+    if (confirm("Excluir '" + sistemas[index].nome + "' da vitrine?")) {
         sistemas.splice(index, 1);
-        await salvarDadosNoArquivo();
         renderizarVitrine(sistemas);
     }
 }
