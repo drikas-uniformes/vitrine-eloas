@@ -7,33 +7,25 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-     <header>
-        <h1>
-            ELOA'S SOLUTIONS 
-            <a href="https://wa.me" target="_blank" style="display: inline-block; margin-left: 12px; font-size: 1rem; background-color: #25D366; color: #ffffff; padding: 5px 14px; border-radius: 20px; text-decoration: none; vertical-align: middle;">
-                📱 (47) 997788107
-            </a>
-        </h1>
-        <p>Sistemas de Gestão & Ordem de Serviço para PC - Sem Mensalidade</p>
+    <header>
+        <h1>ELOA'S SOLUTIONS</h1>
+        <p>Sistemas de Gestão & Ordem de Serviço para PC — Sem Mensalidade</p>
     </header>
-
 
     <section id="painel-admin" class="admin-box oculto">
         <div class="admin-topo">
-            <h2>⚙️ Gerenciar Vitrine (Adicionar, Editar Preço ou Excluir)</h2>
+            <h2>⚙️ Gerenciar Vitrine (Upload de Vídeo, Editar Preço ou Excluir)</h2>
             <button onclick="fecharAdmin()" class="btn-fechar">Fechar Painel</button>
         </div>
 
         <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
-            💡 Role para baixo nos cards abaixo para <strong>Editar Preços</strong> ou <strong>Excluir</strong> sistemas existentes, ou preencha abaixo para adicionar um novo:
+            💡 Selecione um vídeo <strong>.mp4</strong> do seu computador para publicar direto na vitrine online, ou role para baixo para <strong>Editar Preços</strong> e <strong>Excluir</strong> cards existentes:
         </p>
 
         <form id="form-sistema" onsubmit="adicionarSistema(event)">
             <div class="campo-grupo">
-                <label>1. Escolha o Vídeo da pasta "videos":</label>
-                <select id="select-video-pasta" onchange="preencherNomePeloVideo()" required>
-                    <option value="">-- Selecione um vídeo da pasta --</option>
-                </select>
+                <label>1. Enviar Vídeo (.mp4) do Computador:</label>
+                <input type="file" id="input-arquivo-video" accept="video/mp4" onchange="preencherNomePeloArquivo()" required style="padding:8px; background:#0f172a; border:1px solid #38bdf8; border-radius:6px; color:#fff; width:100%;">
             </div>
 
             <div class="campo-grupo">
@@ -54,7 +46,7 @@
 
                 <div class="campo-grupo">
                     <label>4. Preço:</label>
-                    <input type="text" id="novo-preco" placeholder="Ex: R$ 189,00 (Licença Única)" required>
+                    <input type="text" id="novo-preco" placeholder="Ex: R$ 220,00 (Licença Única)" required>
                 </div>
             </div>
 
@@ -63,7 +55,7 @@
                 <textarea id="nova-descricao" rows="2" placeholder="O que esse programa faz..." required></textarea>
             </div>
 
-            <button type="submit" class="btn-salvar">+ Adicionar na Vitrine e Salvar</button>
+            <button type="submit" id="btn-submit-vitrine" class="btn-salvar">+ Enviar Vídeo, Salvar e Publicar na Vitrine Online</button>
         </form>
     </section>
 
@@ -83,10 +75,13 @@
         <button onclick="abrirAdmin()" class="btn-admin-link">⚙️ Gerenciar Vitrine</button>
     </footer>
 
-    <a id="whats-flutuante" href="https://whatsapp.com" class="whats-flutuante" target="_blank">
+    <a id="whats-flutuante" href="https://wa.me" class="whats-flutuante" target="_blank">
         💬 Dúvidas? Fale comigo
     </a>
 
+    <script src="js/videos_disponiveis.js"></script>
+    <script src="js/dados_salvos.js"></script>
     <script src="js/app.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
