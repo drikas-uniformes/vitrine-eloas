@@ -61,10 +61,8 @@ const sistemas = [
     }
 ];
 
-
 function montarLinkWhats(texto) {
-    const base = ["https:", "//", "api.", "whatsapp.com", "/send?phone="].join("");
-    return base + numeroWhatsApp + "&text=" + encodeURIComponent(texto);
+    return "https://whatsapp.com" + numeroWhatsApp + "&text=" + encodeURIComponent(texto);
 }
 
 const linkTopo = document.getElementById("link-topo-whats");
