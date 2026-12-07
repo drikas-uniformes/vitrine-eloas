@@ -7,14 +7,14 @@
     <meta name="description" content="Desenvolvimento de softwares e sistemas de gestão para PC sem mensalidade. Software de Ordem de Serviço, PDV para comércio, controle para igrejas e agendamentos. Atendimento WhatsApp (47) 99778-8107.">
     <meta name="keywords" content="software, softwares, sistema de gestão, software ordem de serviço, sistema pdv loja, software sem mensalidade, programa para computador, software igreja, sistema de agendamento, Eloa's Solutions">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://vercel.app">
+    <link rel="canonical" href="https://vitrine-eloas.vercel.app/">
 
     <meta property="og:title" content="ELOA'S SOLUTIONS | Softwares e Sistemas de Gestão">
     <meta property="og:description" content="Softwares e sistemas para computador sem mensalidade: Ordem de Serviço, Comércio/PDV, Igrejas e Agendamentos.">
-    <meta property="og:url" content="https://vercel.app">
+    <meta property="og:url" content="https://vitrine-eloas.vercel.app/">
     <meta property="og:type" content="website">
 
-    <link rel="stylesheet" href="css/style.css?v=300">
+    <link rel="stylesheet" href="css/style.css?v=400">
 </head>
 <body>
     <header>
@@ -22,9 +22,9 @@
         <p>Softwares, Sistemas de Gestão &amp; Ordem de Serviço para PC — Sem Mensalidade</p>
         <p style="margin-top: 8px; font-size: 1.05rem; font-weight: bold; color: #38bdf8;">
             📱 WhatsApp Business:
-            <a id="link-topo-whats" href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" style="color: #22c55e; text-decoration: none;">
+            <span onclick="chamarZap('Olá! Vi a vitrine da Eloa\'s Solutions e gostaria de falar com você.')" style="color: #22c55e; cursor: pointer; text-decoration: underline;">
                 (47) 99778-8107
-            </a>
+            </span>
         </p>
     </header>
 
@@ -56,36 +56,19 @@
         <button onclick="abrirAdmin()" class="btn-admin-link">⚙️ Gerenciar Vitrine</button>
     </footer>
 
-    <a id="whats-flutuante" href="https://whatsapp.com" class="whats-flutuante" target="_blank" rel="noopener noreferrer">
+    <button onclick="chamarZap('Olá! Vi a vitrine da Eloa\'s Solutions e gostaria de falar com você.')" class="whats-flutuante" style="border: none; cursor: pointer;">
         💬 Dúvidas? Fale comigo
-    </a>
-
-    <script src="js/script.js?v=300"></script>
-    <script src="js/contador.js?v=300"></script>
+    </button>
 
     <script>
-        function abrirConversaWhats(texto) {
-            const linkLimpo = "https://whatsapp.com" + encodeURIComponent(texto);
-            window.open(linkLimpo, "_blank", "noopener,noreferrer");
+        function chamarZap(mensagem) {
+            const p1 = "https://";
+            const p2 = "https://whatsapp.com";
+            const destino = p1 + p2 + encodeURIComponent(mensagem);
+            window.open(destino, "_blank", "noopener,noreferrer");
         }
-
-        document.addEventListener("click", function(e) {
-            const link = e.target.closest("a");
-            if (!link) return;
-            const href = link.getAttribute("href") || "";
-            if (href.includes("whatsapp") || href.includes("wa.me") || link.classList.contains("btn-whatsapp") || link.id === "link-topo-whats" || link.id === "whats-flutuante") {
-                e.preventDefault();
-                e.stopImmediatePropagation();
-                let msg = "Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.";
-                const card = link.closest(".sistema-card");
-                if (card) {
-                    const titulo = card.querySelector("h2")?.innerText || "";
-                    const preco = card.querySelector(".preco")?.innerText || "";
-                    msg = "Olá! Tenho interesse no sistema " + titulo + " (" + preco + ") da Eloa's Solutions.";
-                }
-                abrirConversaWhats(msg);
-            }
-        }, true);
     </script>
+    <script src="js/script.js?v=400"></script>
+    <script src="js/contador.js?v=400"></script>
 </body>
 </html>

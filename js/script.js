@@ -61,15 +61,11 @@ const sistemas = [
     }
 ];
 
-function montarLinkWhats(texto) {
-    return "https://whatsapp.com" + numeroWhatsApp + "&text=" + encodeURIComponent(texto);
+function pedirSistema(index) {
+    const item = sistemas[index];
+    const msg = "Olá! Tenho interesse no sistema " + item.nome + " (" + item.preco + ") da Eloa's Solutions.";
+    chamarZap(msg);
 }
-
-const linkTopo = document.getElementById("link-topo-whats");
-if (linkTopo) linkTopo.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
-
-const btnFlutuante = document.getElementById("whats-flutuante");
-if (btnFlutuante) btnFlutuante.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
 
 function renderizarVitrine(lista) {
     const vitrine = document.getElementById("vitrine");
@@ -77,12 +73,12 @@ function renderizarVitrine(lista) {
     vitrine.innerHTML = "";
     for (let i = 0; i < lista.length; i++) {
         const item = lista[i];
-        const linkWhats = montarLinkWhats("Olá! Tenho interesse no sistema " + item.nome + " (" + item.preco + ") da Eloa's Solutions.");
+        const indexOriginal = sistemas.indexOf(item);
         let botoesAdmin = "";
         if (modoAdminAtivo) {
-            botoesAdmin = '<div style="display:flex; gap:8px; margin-top:12px; border-top:1px solid #334155; padding-top:10px;"><button onclick="editarSistema(' + i + ')" style="flex:1; background:#f59e0b; color:#000; border:none; padding:10px; border-radius:6px; font-weight:bold; cursor:pointer;">✏️ Editar Preço</button><button onclick="removerSistema(' + i + ')" class="btn-excluir" style="flex:1; margin-top:0; padding:10px;">🗑️ Excluir</button></div>';
+            botoesAdmin = '<div style="display:flex; gap:8px; margin-top:12px; border-top:1px solid #334155; padding-top:10px;"><button onclick="editarSistema(' + indexOriginal + ')" style="flex:1; background:#f59e0b; color:#000; border:none; padding:10px; border-radius:6px; font-weight:bold; cursor:pointer;">✏️ Editar Preço</button><button onclick="removerSistema(' + indexOriginal + ')" class="btn-excluir" style="flex:1; margin-top:0; padding:10px;">🗑️ Excluir</button></div>';
         }
-        vitrine.innerHTML += '<div class="sistema-card"><div class="video-container"><video controls preload="metadata" playsinline><source src="' + item.video + '" type="video/mp4"></video></div><div class="sistema-info"><span class="tag-categoria">' + item.categoriaNome + '</span><h2>' + item.nome + '</h2><p>' + item.descricao + '</p><span class="preco">' + item.preco + '</span><a href="' + linkWhats + '" target="_blank" class="btn-whatsapp">Tratar direto comigo no WhatsApp</a>' + botoesAdmin + '</div></div>';
+        vitrine.innerHTML += '<div class="sistema-card"><div class="video-container"><video controls preload="metadata" playsinline><source src="' + item.video + '" type="video/mp4"></video></div><div class="sistema-info"><span class="tag-categoria">' + item.categoriaNome + '</span><h2>' + item.nome + '</h2><p>' + item.descricao + '</p><span class="preco">' + item.preco + '</span><button onclick="pedirSistema(' + indexOriginal + ')" class="btn-whatsapp" style="width:100%; border:none; cursor:pointer; font-size:1rem;">Tratar direto comigo no WhatsApp</button>' + botoesAdmin + '</div></div>';
     }
 }
 
