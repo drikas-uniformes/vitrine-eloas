@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELOA'S SOLUTIONS | Softwares e Sistemas de Gestão Sem Mensalidade</title>
+    <meta name="description" content="Desenvolvimento de softwares e sistemas de gestão para PC sem mensalidade. Software de Ordem de Serviço, PDV para comércio, controle para igrejas e agendamentos. Atendimento WhatsApp (47) 99778-8107.">
+    <meta name="keywords" content="software, softwares, sistema de gestão, software ordem de serviço, sistema pdv loja, software sem mensalidade, programa para computador, software igreja, sistema de agendamento, Eloa's Solutions">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://vercel.app">
+
+    <meta property="og:title" content="ELOA'S SOLUTIONS | Softwares e Sistemas de Gestão">
+    <meta property="og:description" content="Softwares e sistemas para computador sem mensalidade: Ordem de Serviço, Comércio/PDV, Igrejas e Agendamentos.">
+    <meta property="og:url" content="https://vercel.app">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="css/style.css?v=205">
+</head>
+<body>
+    <header>
+        <h1>ELOA'S SOLUTIONS</h1>
+        <p>Softwares, Sistemas de Gestão &amp; Ordem de Serviço para PC — Sem Mensalidade</p>
+        <p style="margin-top: 8px; font-size: 1.05rem; font-weight: bold; color: #38bdf8;">
+            📱 WhatsApp Business:
+            <a id="link-topo-whats" href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" style="color: #22c55e; text-decoration: none;">
+                (47) 99778-8107
+            </a>
+        </p>
+    </header>
+
+    <section id="painel-admin" class="admin-box oculto">
+        <div class="admin-topo">
+            <h2>⚙️ Gerenciar Vitrine</h2>
+            <button onclick="fecharAdmin()" class="btn-fechar">Fechar Painel</button>
+        </div>
+    </section>
+
+    <nav class="filtros">
+        <button class="btn-filtro ativo" onclick="filtrar('todos', this)">Todos os Sistemas</button>
+        <button class="btn-filtro" onclick="filtrar('os', this)">Ordem de Serviço</button>
+        <button class="btn-filtro" onclick="filtrar('igreja', this)">Igrejas</button>
+        <button class="btn-filtro" onclick="filtrar('comercio', this)">Comércio</button>
+        <button class="btn-filtro" onclick="filtrar('agendamento', this)">Agendamentos</button>
+    </nav>
+
+    <main id="vitrine"></main>
+
+    <section style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0);" aria-hidden="true">
+        <h2>Softwares e Sistemas para Computador — Eloa's Solutions</h2>
+        <p>Desenvolvimento de software comercial, software de ordem de serviço, sistema PDV para loja de roupas e comércio, software administrativo para igrejas e sistema de controle de agendamentos para PC Windows sem mensalidade.</p>
+    </section>
+
+    <footer>
+        <p><strong>ELOA'S SOLUTIONS</strong> — Desenvolvimento de Softwares e Sistemas para Computador</p>
+        <p class="footer-detalhe">Envio imediato • Suporte na instalação • Atendimento direto via WhatsApp Business: (47) 99778-8107</p>
+        <button onclick="abrirAdmin()" class="btn-admin-link">⚙️ Gerenciar Vitrine</button>
+    </footer>
+
+    <a id="whats-flutuante" href="https://whatsapp.com" class="whats-flutuante" target="_blank" rel="noopener noreferrer">
+        💬 Dúvidas? Fale comigo
+    </a>
+
+    <script src="js/script.js?v=205"></script>
+    <script src="js/contador.js?v=205"></script>
+
+    <script>
+        document.addEventListener("click", function(e) {
+            const link = e.target.closest("a");
+            if (!link) return;
+            const href = link.getAttribute("href") || "";
+            if (href.includes("whatsapp") || href.includes("wa.me")) {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                let msg = "Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.";
+                const card = link.closest(".sistema-card");
+                if (card) {
+                    const titulo = card.querySelector("h2")?.innerText || "";
+                    const preco = card.querySelector(".preco")?.innerText || "";
+                    msg = "Olá! Tenho interesse no sistema " + titulo + " (" + preco + ") da Eloa's Solutions.";
+                }
+                const urlFinal = "https:" + "//" + "https://whatsapp.com" + encodeURIComponent(msg);
+                window.open(urlFinal, "_blank", "noopener,noreferrer");
+            }
+        }, true);
+    </script>
+</body>
+</html>
