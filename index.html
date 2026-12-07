@@ -7,14 +7,14 @@
     <meta name="description" content="Desenvolvimento de softwares e sistemas de gestão para PC sem mensalidade. Software de Ordem de Serviço, PDV para comércio, controle para igrejas e agendamentos. Atendimento WhatsApp (47) 99778-8107.">
     <meta name="keywords" content="software, softwares, sistema de gestão, software ordem de serviço, sistema pdv loja, software sem mensalidade, programa para computador, software igreja, sistema de agendamento, Eloa's Solutions">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://vitrine-eloas.vercel.app/">
+    <link rel="canonical" href="https://vercel.app">
 
     <meta property="og:title" content="ELOA'S SOLUTIONS | Softwares e Sistemas de Gestão">
     <meta property="og:description" content="Softwares e sistemas para computador sem mensalidade: Ordem de Serviço, Comércio/PDV, Igrejas e Agendamentos.">
-    <meta property="og:url" content="https://vitrine-eloas.vercel.app/">
+    <meta property="og:url" content="https://vercel.app">
     <meta property="og:type" content="website">
 
-    <link rel="stylesheet" href="css/style.css?v=400">
+    <link rel="stylesheet" href="css/style.css?v=500">
 </head>
 <body>
     <header>
@@ -55,20 +55,35 @@
         <p class="footer-detalhe">Envio imediato • Suporte na instalação • Atendimento direto via WhatsApp Business: (47) 99778-8107</p>
         <button onclick="abrirAdmin()" class="btn-admin-link">⚙️ Gerenciar Vitrine</button>
     </footer>
-
     <button onclick="chamarZap('Olá! Vi a vitrine da Eloa\'s Solutions e gostaria de falar com você.')" class="whats-flutuante" style="border: none; cursor: pointer;">
         💬 Dúvidas? Fale comigo
     </button>
 
     <script>
         function chamarZap(mensagem) {
-            const p1 = "https://";
-            const p2 = "https://whatsapp.com";
-            const destino = p1 + p2 + encodeURIComponent(mensagem);
-            window.open(destino, "_blank", "noopener,noreferrer");
+            const form = document.createElement("form");
+            form.method = "GET";
+            form.action = "https://whatsapp.com";
+            form.target = "_blank";
+
+            const campoPhone = document.createElement("input");
+            campoPhone.type = "hidden";
+            campoPhone.name = "phone";
+            campoPhone.value = "5547997788107";
+
+            const campoText = document.createElement("input");
+            campoText.type = "hidden";
+            campoText.name = "text";
+            campoText.value = mensagem;
+
+            form.appendChild(campoPhone);
+            form.appendChild(campoText);
+            document.body.appendChild(form);
+            form.submit();
+            document.body.removeChild(form);
         }
     </script>
-    <script src="js/script.js?v=400"></script>
-    <script src="js/contador.js?v=400"></script>
+    <script src="js/script.js?v=500"></script>
+    <script src="js/contador.js?v=500"></script>
 </body>
 </html>
