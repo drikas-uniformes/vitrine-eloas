@@ -1,4 +1,4 @@
-﻿const numeroWhatsApp = "5547997788107";
+const numeroWhatsApp = "5547997788107";
 const senhaAdmin = "207798";
 
 let modoAdminAtivo = false;
