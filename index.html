@@ -14,7 +14,7 @@
     <meta property="og:url" content="https://vercel.app">
     <meta property="og:type" content="website">
 
-    <link rel="stylesheet" href="css/style.css?v=500">
+    <link rel="stylesheet" href="css/style.css?v=600">
 </head>
 <body>
     <header>
@@ -63,27 +63,21 @@
         function chamarZap(mensagem) {
             const form = document.createElement("form");
             form.method = "GET";
-            form.action = "https://whatsapp.com";
+            form.action = "https://wa.me";
             form.target = "_blank";
-
-            const campoPhone = document.createElement("input");
-            campoPhone.type = "hidden";
-            campoPhone.name = "phone";
-            campoPhone.value = "5547997788107";
 
             const campoText = document.createElement("input");
             campoText.type = "hidden";
             campoText.name = "text";
             campoText.value = mensagem;
 
-            form.appendChild(campoPhone);
             form.appendChild(campoText);
             document.body.appendChild(form);
             form.submit();
             document.body.removeChild(form);
         }
     </script>
-    <script src="js/script.js?v=500"></script>
-    <script src="js/contador.js?v=500"></script>
+    <script src="js/script.js?v=600"></script>
+    <script src="js/contador.js?v=600"></script>
 </body>
 </html>
