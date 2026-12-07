@@ -1,12 +1,20 @@
-// Número configurado: +55 47 99778-8107
+﻿// Número configurado: +55 47 99778-8107
 const numeroWhatsApp = "5547997788107";
 
-// Senha para abrir o painel de edição/cadastro na tela
-const senhaAdmin = "1234";
+// Sua senha pessoal (sem nenhuma dica na tela)
+const senhaAdmin = "207798";
 
 let modoAdminAtivo = false;
 
 const sistemasPadrao = [
+    {
+        nome: "Sistema de Gestão & PDV - Loja de Roupas",
+        categoria: "comercio",
+        categoriaNome: "Comércio",
+        descricao: "Sistema completo para Loja de Roupas em Dark Blue: PDV com leitor de código de barras, QR Code PIX na tela, cupom fiscal/térmico, etiquetas EAN-13, grade Masculino/Feminino, trocas com vale-crédito, comissão de vendedores e backup USB.",
+        preco: "R$ 220,00 (Licença Única)",
+        video: "videos/video_demonstracao_loja.mp4"
+    },
     {
         nome: "Assistência Técnica Games & Ordem de Serviço",
         categoria: "os",
@@ -57,30 +65,27 @@ const sistemasPadrao = [
     }
 ];
 
-// Usa o arquivo salvo pelo Python se existir; senão usa o padrão
-let sistemas = (typeof sistemasSalvosNoArquivo !== "undefined" && Array.isArray(sistemasSalvosNoArquivo))
+let sistemas = (typeof sistemasSalvosNoArquivo !== "undefined" && Array.isArray(sistemasSalvosNoArquivo) && sistemasSalvosNoArquivo.length > 0)
     ? sistemasSalvosNoArquivo
     : sistemasPadrao;
 
 function salvarDadosNoArquivo() {
-    fetch("/salvar", {
+    return fetch("/salvar", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(sistemas)
-    }).catch(function(erro) {
-        console.log("Aviso ao salvar no servidor local:", erro);
     });
 }
 
-// Link universal oficial do WhatsApp (funciona no PC e no Celular sem erro de domínio)
 function montarLinkWhats(textoMensagem) {
     const msgCodificada = encodeURIComponent(textoMensagem);
-    return "https://whatsapp.com" + numeroWhatsApp + "&text=" + msgCodificada;
+    return "https://wa.me" + numeroWhatsApp + "?text=" + msgCodificada;
 }
 
-// Configura o botão flutuante do WhatsApp
 const btnFlutuante = document.getElementById("whats-flutuante");
-btnFlutuante.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
+if (btnFlutuante) {
+    btnFlutuante.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
+}
 
 const vitrine = document.getElementById("vitrine");
 
@@ -103,9 +108,8 @@ function renderizarVitrine(lista) {
         vitrine.innerHTML +=
             '<div class="sistema-card">' +
                 '<div class="video-container">' +
-                    '<span class="video-placeholder">⚠️ Arquivo não encontrado: ' + item.video + '</span>' +
                     '<video controls preload="metadata" playsinline>' +
-                        '<source src="' + item.video + '" type="video/mp4" onerror="this.parentElement.style.display=\'none\'">' +
+                        '<source src="' + item.video + '" type="video/mp4">' +
                     '</video>' +
                 '</div>' +
                 '<div class="sistema-info">' +
@@ -119,7 +123,6 @@ function renderizarVitrine(lista) {
             '</div>';
     }
 }
-
 function filtrar(categoria, botaoClicado) {
     document.querySelectorAll(".btn-filtro").forEach(function(btn) {
         btn.classList.remove("ativo");
@@ -136,38 +139,21 @@ function filtrar(categoria, botaoClicado) {
     }
 }
 
-function carregarSelectVideos() {
-    const select = document.getElementById("select-video-pasta");
-    select.innerHTML = '<option value="">-- Selecione um vídeo da pasta --</option>';
-
-    if (typeof videosDaPasta !== "undefined" && Array.isArray(videosDaPasta)) {
-        videosDaPasta.forEach(function(arquivo) {
-            const option = document.createElement("option");
-            option.value = arquivo;
-            option.textContent = arquivo;
-            select.appendChild(option);
-        });
-    }
-}
-
-function preencherNomePeloVideo() {
-    const arquivo = document.getElementById("select-video-pasta").value;
+function preencherNomePeloArquivo() {
+    const input = document.getElementById("input-arquivo-video");
     const campoNome = document.getElementById("novo-nome");
-    if (arquivo) {
-        const nomeLimpo = arquivo
+    if (input.files && input.files[0]) {
+        const nomeLimpo = input.files[0].name
             .replace(/\.mp4$/i, "")
             .replace(/[_-]+/g, " ");
         campoNome.value = nomeLimpo;
-    } else {
-        campoNome.value = "";
     }
 }
 
 function abrirAdmin() {
-    const senhaDigitada = prompt("Digite a senha de administrador (padrão: 1234):");
+    const senhaDigitada = prompt("Área Restrita — Digite sua senha:");
     if (senhaDigitada === senhaAdmin) {
         modoAdminAtivo = true;
-        carregarSelectVideos();
         document.getElementById("painel-admin").classList.remove("oculto");
         window.scrollTo({ top: 0, behavior: "smooth" });
         renderizarVitrine(sistemas);
@@ -182,63 +168,72 @@ function fecharAdmin() {
     renderizarVitrine(sistemas);
 }
 
-function adicionarSistema(event) {
+async function adicionarSistema(event) {
     event.preventDefault();
 
-    const arquivoSelecionado = document.getElementById("select-video-pasta").value;
-    if (!arquivoSelecionado) {
-        alert("Selecione um vídeo da lista!");
+    const inputArquivo = document.getElementById("input-arquivo-video");
+    if (!inputArquivo.files || !inputArquivo.files[0]) {
+        alert("Selecione um arquivo de vídeo (.mp4) do seu computador!");
         return;
     }
 
+    const arquivo = inputArquivo.files[0];
     const nome = document.getElementById("novo-nome").value;
     const selectCat = document.getElementById("nova-categoria");
     const categoria = selectCat.value;
     const categoriaNome = selectCat.options[selectCat.selectedIndex].text;
     const preco = document.getElementById("novo-preco").value;
     const descricao = document.getElementById("nova-descricao").value;
-    const caminhoVideo = "videos/" + arquivoSelecionado;
 
-    const novoItem = {
-        nome: nome,
-        categoria: categoria,
-        categoriaNome: categoriaNome,
-        descricao: descricao,
-        preco: preco,
-        video: caminhoVideo
-    };
+    const btn = document.getElementById("btn-submit-vitrine");
+    btn.disabled = true;
+    btn.textContent = "⏳ Enviando vídeo e publicando no site... Aguarde...";
 
-    sistemas.unshift(novoItem);
-    salvarDadosNoArquivo();
+    try {
+        const nomeSeguro = arquivo.name.replace(/\s+/g, "_");
+        const respUpload = await fetch("/upload_video?nome=" + encodeURIComponent(nomeSeguro), {
+            method: "POST",
+            body: arquivo
+        });
 
-    document.getElementById("form-sistema").reset();
-    renderizarVitrine(sistemas);
-    alert("Sistema adicionado e salvo!");
+        if (!respUpload.ok) {
+            throw new Error("Abra a vitrine pelo arquivo 'atualizar_e_rodar.py' no PyCharm para fazer upload!");
+        }
+
+        const novoItem = {
+            nome: nome,
+            categoria: categoria,
+            categoriaNome: categoriaNome,
+            descricao: descricao,
+            preco: preco,
+            video: "videos/" + nomeSeguro
+        };
+
+        sistemas.unshift(novoItem);
+        await salvarDadosNoArquivo();
+        renderizarVitrine(sistemas);
+        document.getElementById("form-sistema").reset();
+        alert("✅ Vídeo enviado e publicado! Em 20 segundos já estará no ar em vitrine-eloas.vercel.app!");
+    } catch (erro) {
+        alert("⚠️ " + erro.message);
+    } finally {
+        btn.disabled = false;
+        btn.textContent = "+ Enviar Vídeo, Salvar e Publicar na Vitrine Online";
+    }
 }
 
-function editarSistema(index) {
-    const item = sistemas[index];
-    const novoPreco = prompt("Digite o novo preço para '" + item.nome + "':", item.preco);
-    if (novoPreco === null) return;
-
-    const novoNome = prompt("Nome do sistema:", item.nome);
-    if (novoNome === null) return;
-
-    const novaDescricao = prompt("Descrição do sistema:", item.descricao);
-    if (novaDescricao === null) return;
-
-    sistemas[index].preco = novoPreco;
-    sistemas[index].nome = novoNome;
-    sistemas[index].descricao = novaDescricao;
-
-    salvarDadosNoArquivo();
-    renderizarVitrine(sistemas);
-    alert("Preço e informações atualizados!");
+function editarSistema(indice) {
+    const novoPreco = prompt("Digite o novo preço para '" + sistemas[indice].nome + "':", sistemas[indice].preco);
+    if (novoPreco !== null && novoPreco.trim() !== "") {
+        sistemas[indice].preco = novoPreco.trim();
+        salvarDadosNoArquivo();
+        renderizarVitrine(sistemas);
+    }
 }
 
-function removerSistema(index) {
-    if (confirm("Tem certeza que deseja excluir '" + sistemas[index].nome + "' da vitrine?")) {
-        sistemas.splice(index, 1);
+function removerSistema(indice) {
+    if (confirm("Deseja realmente excluir '" + sistemas[indice].nome + "' da vitrine?")) {
+        sistemas.splice(indice, 1);
         salvarDadosNoArquivo();
         renderizarVitrine(sistemas);
     }
