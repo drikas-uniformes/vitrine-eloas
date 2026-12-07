@@ -68,7 +68,7 @@ let sistemas = (typeof sistemasSalvosNoArquivo !== "undefined" && Array.isArray(
 
 function montarLinkWhats(textoMensagem) {
     const msgCodificada = encodeURIComponent(textoMensagem);
-    return "https://whatsapp.com" + numeroWhatsApp + "&text=" + msgCodificada;
+    return "https://wa.me" + numeroWhatsApp + "?text=" + msgCodificada;
 }
 
 const btnFlutuante = document.getElementById("whats-flutuante");
