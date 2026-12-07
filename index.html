@@ -14,8 +14,7 @@
     <meta property="og:url" content="https://vercel.app">
     <meta property="og:type" content="website">
 
-    <link rel="stylesheet" href="css/style.css?v=202">
-    <script src="js/blindagem.js?v=202"></script>
+    <link rel="stylesheet" href="css/style.css?v=300">
 </head>
 <body>
     <header>
@@ -23,7 +22,7 @@
         <p>Softwares, Sistemas de Gestão &amp; Ordem de Serviço para PC — Sem Mensalidade</p>
         <p style="margin-top: 8px; font-size: 1.05rem; font-weight: bold; color: #38bdf8;">
             📱 WhatsApp Business:
-            <a id="link-topo-whats" href="https://wa.me" target="_blank" rel="noopener noreferrer" style="color: #22c55e; text-decoration: none;">
+            <a id="link-topo-whats" href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" style="color: #22c55e; text-decoration: none;">
                 (47) 99778-8107
             </a>
         </p>
@@ -57,11 +56,36 @@
         <button onclick="abrirAdmin()" class="btn-admin-link">⚙️ Gerenciar Vitrine</button>
     </footer>
 
-    <a id="whats-flutuante" href="https://wa.me" class="whats-flutuante" target="_blank" rel="noopener noreferrer">
+    <a id="whats-flutuante" href="https://whatsapp.com" class="whats-flutuante" target="_blank" rel="noopener noreferrer">
         💬 Dúvidas? Fale comigo
     </a>
 
-    <script src="js/script.js?v=202"></script>
-    <script src="js/contador.js?v=202"></script>
+    <script src="js/script.js?v=300"></script>
+    <script src="js/contador.js?v=300"></script>
+
+    <script>
+        function abrirConversaWhats(texto) {
+            const linkLimpo = "https://whatsapp.com" + encodeURIComponent(texto);
+            window.open(linkLimpo, "_blank", "noopener,noreferrer");
+        }
+
+        document.addEventListener("click", function(e) {
+            const link = e.target.closest("a");
+            if (!link) return;
+            const href = link.getAttribute("href") || "";
+            if (href.includes("whatsapp") || href.includes("wa.me") || link.classList.contains("btn-whatsapp") || link.id === "link-topo-whats" || link.id === "whats-flutuante") {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                let msg = "Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.";
+                const card = link.closest(".sistema-card");
+                if (card) {
+                    const titulo = card.querySelector("h2")?.innerText || "";
+                    const preco = card.querySelector(".preco")?.innerText || "";
+                    msg = "Olá! Tenho interesse no sistema " + titulo + " (" + preco + ") da Eloa's Solutions.";
+                }
+                abrirConversaWhats(msg);
+            }
+        }, true);
+    </script>
 </body>
 </html>
