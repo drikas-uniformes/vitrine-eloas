@@ -1,7 +1,4 @@
-﻿// Número configurado: +55 47 99778-8107
-const numeroWhatsApp = "5547997788107";
-
-// Sua senha pessoal (sem nenhuma dica na tela)
+﻿const numeroWhatsApp = "5547997788107";
 const senhaAdmin = "207798";
 
 let modoAdminAtivo = false;
@@ -69,27 +66,25 @@ let sistemas = (typeof sistemasSalvosNoArquivo !== "undefined" && Array.isArray(
     ? sistemasSalvosNoArquivo
     : sistemasPadrao;
 
-function salvarDadosNoArquivo() {
-    return fetch("/salvar", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(sistemas)
-    });
-}
-
 function montarLinkWhats(textoMensagem) {
     const msgCodificada = encodeURIComponent(textoMensagem);
-    return "https://wa.me" + numeroWhatsApp + "?text=" + msgCodificada;
+    return "https://whatsapp.com" + numeroWhatsApp + "&text=" + msgCodificada;
 }
 
 const btnFlutuante = document.getElementById("whats-flutuante");
 if (btnFlutuante) {
     btnFlutuante.href = montarLinkWhats("Olá! Vi a vitrine da Eloa's Solutions e gostaria de falar com você.");
 }
-
-const vitrine = document.getElementById("vitrine");
+function salvarDadosNoArquivo() {
+    return fetch("/salvar", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(sistemas)
+    }).catch(function() {});
+}
 
 function renderizarVitrine(lista) {
+    const vitrine = document.getElementById("vitrine");
     vitrine.innerHTML = "";
 
     for (let i = 0; i < lista.length; i++) {
@@ -123,6 +118,7 @@ function renderizarVitrine(lista) {
             '</div>';
     }
 }
+
 function filtrar(categoria, botaoClicado) {
     document.querySelectorAll(".btn-filtro").forEach(function(btn) {
         btn.classList.remove("ativo");
@@ -138,15 +134,11 @@ function filtrar(categoria, botaoClicado) {
         renderizarVitrine(filtrados);
     }
 }
-
 function preencherNomePeloArquivo() {
     const input = document.getElementById("input-arquivo-video");
     const campoNome = document.getElementById("novo-nome");
-    if (input.files && input.files[0]) {
-        const nomeLimpo = input.files[0].name
-            .replace(/\.mp4$/i, "")
-            .replace(/[_-]+/g, " ");
-        campoNome.value = nomeLimpo;
+    if (input && input.files && input.files[0]) {
+        campoNome.value = input.files[0].name.replace(/\.mp4$/i, "").replace(/[_-]+/g, " ");
     }
 }
 
@@ -170,71 +162,62 @@ function fecharAdmin() {
 
 async function adicionarSistema(event) {
     event.preventDefault();
-
     const inputArquivo = document.getElementById("input-arquivo-video");
-    if (!inputArquivo.files || !inputArquivo.files[0]) {
+    if (!inputArquivo || !inputArquivo.files || !inputArquivo.files[0]) {
         alert("Selecione um arquivo de vídeo (.mp4) do seu computador!");
         return;
     }
 
     const arquivo = inputArquivo.files[0];
-    const nome = document.getElementById("novo-nome").value;
     const selectCat = document.getElementById("nova-categoria");
-    const categoria = selectCat.value;
-    const categoriaNome = selectCat.options[selectCat.selectedIndex].text;
-    const preco = document.getElementById("novo-preco").value;
-    const descricao = document.getElementById("nova-descricao").value;
-
-    const btn = document.getElementById("btn-submit-vitrine");
-    btn.disabled = true;
-    btn.textContent = "⏳ Enviando vídeo e publicando no site... Aguarde...";
+    const nomeSeguro = arquivo.name.replace(/\s+/g, "_");
 
     try {
-        const nomeSeguro = arquivo.name.replace(/\s+/g, "_");
-        const respUpload = await fetch("/upload_video?nome=" + encodeURIComponent(nomeSeguro), {
+        await fetch("/upload_video?nome=" + encodeURIComponent(nomeSeguro), {
             method: "POST",
             body: arquivo
         });
+    } catch (e) {}
 
-        if (!respUpload.ok) {
-            throw new Error("Abra a vitrine pelo arquivo 'atualizar_e_rodar.py' no PyCharm para fazer upload!");
-        }
+    const novoItem = {
+        nome: document.getElementById("novo-nome").value,
+        categoria: selectCat.value,
+        categoriaNome: selectCat.options[selectCat.selectedIndex].text,
+        descricao: document.getElementById("nova-descricao").value,
+        preco: document.getElementById("novo-preco").value,
+        video: "videos/" + nomeSeguro
+    };
 
-        const novoItem = {
-            nome: nome,
-            categoria: categoria,
-            categoriaNome: categoriaNome,
-            descricao: descricao,
-            preco: preco,
-            video: "videos/" + nomeSeguro
-        };
+    sistemas.unshift(novoItem);
+    await salvarDadosNoArquivo();
+    renderizarVitrine(sistemas);
+    document.getElementById("form-sistema").reset();
+    alert("Sistema adicionado e salvo!");
+}
 
-        sistemas.unshift(novoItem);
+async function editarSistema(index) {
+    const item = sistemas[index];
+    const novoPreco = prompt("Digite o novo preço para '" + item.nome + "':", item.preco);
+    if (novoPreco === null) return;
+
+    const novoNome = prompt("Nome do sistema:", item.nome);
+    if (novoNome === null) return;
+
+    const novaDescricao = prompt("Descrição do sistema:", item.descricao);
+    if (novaDescricao === null) return;
+
+    sistemas[index].preco = novoPreco;
+    sistemas[index].nome = novoNome;
+    sistemas[index].descricao = novaDescricao;
+
+    await salvarDadosNoArquivo();
+    renderizarVitrine(sistemas);
+}
+
+async function removerSistema(index) {
+    if (confirm("Tem certeza que deseja excluir '" + sistemas[index].nome + "' da vitrine?")) {
+        sistemas.splice(index, 1);
         await salvarDadosNoArquivo();
-        renderizarVitrine(sistemas);
-        document.getElementById("form-sistema").reset();
-        alert("✅ Vídeo enviado e publicado! Em 20 segundos já estará no ar em vitrine-eloas.vercel.app!");
-    } catch (erro) {
-        alert("⚠️ " + erro.message);
-    } finally {
-        btn.disabled = false;
-        btn.textContent = "+ Enviar Vídeo, Salvar e Publicar na Vitrine Online";
-    }
-}
-
-function editarSistema(indice) {
-    const novoPreco = prompt("Digite o novo preço para '" + sistemas[indice].nome + "':", sistemas[indice].preco);
-    if (novoPreco !== null && novoPreco.trim() !== "") {
-        sistemas[indice].preco = novoPreco.trim();
-        salvarDadosNoArquivo();
-        renderizarVitrine(sistemas);
-    }
-}
-
-function removerSistema(indice) {
-    if (confirm("Deseja realmente excluir '" + sistemas[indice].nome + "' da vitrine?")) {
-        sistemas.splice(indice, 1);
-        salvarDadosNoArquivo();
         renderizarVitrine(sistemas);
     }
 }

@@ -42,14 +42,14 @@ function renderizarVitrine(lista) {
 
         let botoesAdmin = "";
         if (modoAdminAtivo) {
-            botoesAdmin = 
+            botoesAdmin =
                 '<div style="display:flex; gap:8px; margin-top:12px; border-top:1px solid #334155; padding-top:10px;">' +
                     '<button onclick="editarSistema(' + i + ')" style="flex:1; background:#f59e0b; color:#000; border:none; padding:10px; border-radius:6px; font-weight:bold; cursor:pointer;">✏️ Editar Preço</button>' +
                     '<button onclick="removerSistema(' + i + ')" class="btn-excluir" style="flex:1; margin-top:0; padding:10px;">🗑️ Excluir</button>' +
                 '</div>';
         }
 
-        vitrine.innerHTML += 
+        vitrine.innerHTML +=
             '<div class="sistema-card">' +
                 '<div class="video-container">' +
                     '<span class="video-placeholder">⚠️ Arquivo não encontrado: ' + item.video + '</span>' +
