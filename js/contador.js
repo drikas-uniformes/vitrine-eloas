@@ -1,77 +1,43 @@
 (function () {
-    const CHAVE_DONO = "eloas_admin_ignorar_visita";
-    const CHAVE_CACHE = "eloas_ultimo_total_visitas";
-    const NAMESPACE = "vitrine_eloas_solutions_sc";
-    const KEY_CONTADOR = "acessos_v1";
+  const NAMESPACE = "eloas-solutions-vitrine";
+  const KEY = "visitas-totais";
+  const STORAGE_LOCAL = "eloas_visitas_backup";
 
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("admin") === "1" || params.get("dono") === "1") {
-        localStorage.setItem(CHAVE_DONO, "sim");
+  function exibirNoPainel(total) {
+    const painel = document.getElementById("painel-admin");
+    if (!painel) return;
+
+    let badge = document.getElementById("contador-visitas-real");
+    if (!badge) {
+      badge = document.createElement("div");
+      badge.id = "contador-visitas-real";
+      badge.style.cssText =
+        "margin: 12px 0; padding: 10px 14px; background: #0f172a; border: 1px solid #38bdf8; border-radius: 8px; color: #e2e8f0; font-weight: bold; font-size: 0.98rem;";
+      painel.appendChild(badge);
     }
+    badge.innerHTML = `👁️ Total de Visitas Reais na Vitrine: <span style="color:#22c55e; font-size:1.15rem;">${total}</span>`;
+  }
 
-    const abrirAdminOriginal = window.abrirAdmin;
-    window.abrirAdmin = function () {
-        localStorage.setItem(CHAVE_DONO, "sim");
-        if (typeof abrirAdminOriginal === "function") abrirAdminOriginal();
-    };
-
-    function exibirNoRodape(total, ehDono) {
-        const rodape = document.querySelector("footer");
-        if (!rodape) return;
-
-        let caixa = document.getElementById("contador-visitas-eloas");
-        if (!caixa) {
-            caixa = document.createElement("p");
-            caixa.id = "contador-visitas-eloas";
-            caixa.style.marginTop = "12px";
-            caixa.style.marginBottom = "8px";
-            caixa.style.fontSize = "0.95rem";
-            caixa.style.color = "#cbd5e1";
-
-            const btnAdmin = rodape.querySelector(".btn-admin-link");
-            if (btnAdmin) rodape.insertBefore(caixa, btnAdmin);
-            else rodape.appendChild(caixa);
-        }
-
-        const etiquetaDono = ehDono
-            ? " <span style='color:#38bdf8; font-size:0.82rem;'>(Seu acesso não foi contado)</span>"
-            : "";
-
-        caixa.innerHTML = "👁️ Visitas na vitrine: <strong style='color:#22c55e;'>" + total + "</strong>" + etiquetaDono;
+  async function registrarVisitaGlobal() {
+    try {
+      const resp = await fetch(`https://counterapi.dev{NAMESPACE}/${KEY}/up`, {
+        cache: "no-store"
+      });
+      if (!resp.ok) throw new Error("Falha na API");
+      const dados = await resp.json();
+      const total = dados.count || 1;
+      localStorage.setItem(STORAGE_LOCAL, String(total));
+      exibirNoPainel(total);
+    } catch (e) {
+      const atual = parseInt(localStorage.getItem(STORAGE_LOCAL) || "0", 10) + 1;
+      localStorage.setItem(STORAGE_LOCAL, String(atual));
+      exibirNoPainel(atual);
     }
+  }
 
-    async function iniciarContador() {
-        const ehDono = localStorage.getItem(CHAVE_DONO) === "sim";
-        const jaContouSessao = sessionStorage.getItem("eloas_sessao_ok") === "sim";
-
-        // Mostra na hora o valor em cache para nunca ficar invisível no rodapé
-        const valorInicial = parseInt(localStorage.getItem(CHAVE_CACHE) || "0", 10);
-        exibirNoRodape(valorInicial, ehDono);
-
-        const acao = (ehDono || jaContouSessao) ? "" : "/up";
-        const url = "https://api.counterapi.dev/v1/" + NAMESPACE + "/" + KEY_CONTADOR + acao;
-
-        try {
-            const resp = await fetch(url, { cache: "no-store" });
-            const dados = await resp.json();
-            if (dados && typeof dados.count === "number") {
-                localStorage.setItem(CHAVE_CACHE, String(dados.count));
-                if (!ehDono) sessionStorage.setItem("eloas_sessao_ok", "sim");
-                exibirNoRodape(dados.count, ehDono);
-            }
-        } catch (e) {
-            if (!ehDono && !jaContouSessao) {
-                const novo = valorInicial + 1;
-                localStorage.setItem(CHAVE_CACHE, String(novo));
-                sessionStorage.setItem("eloas_sessao_ok", "sim");
-                exibirNoRodape(novo, ehDono);
-            }
-        }
-    }
-
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", iniciarContador);
-    } else {
-        iniciarContador();
-    }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", registrarVisitaGlobal);
+  } else {
+    registrarVisitaGlobal();
+  }
 })();
