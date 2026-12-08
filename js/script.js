@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+          {
+        nome: "Eloa's OS Pro 3.0 — Assistência Técnica, PDV & Games",
+        categoria: "os",
+        categoriaNome: "Ordem de Serviço",
+        descricao: "Sistema completo em Dark Blue para Assistência Técnica, Loja de Games e Comércio. Ordem de Serviço, PDV com leitor de código de barras, PIX QR Code automático, impressão térmica não fiscal (58mm/80mm), PDF A4 e fluxo de caixa.",
+        preco: "R$ 220,00 (Licença Única)",
+        video: "videos/eloas_os_pro_3.mp4"
+    },
+
       {
     nome: "Loja Cosmético 2.4 — Gestão & PDV Completo",
     categoria: "comercio",
