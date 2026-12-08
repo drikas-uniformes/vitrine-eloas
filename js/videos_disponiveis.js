@@ -1,4 +1,5 @@
 const videosDaPasta = [
+    "Video_Apresentacao_Eloas_Completo_HD.mp4",
     "Apresentacao_Pro_Pintura.mp4",
     "OS.mp4",
     "Salao_Barbearia.mp4",
