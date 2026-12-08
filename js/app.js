@@ -2,7 +2,17 @@ const numeroWhatsApp = "5547997788107";
 const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
+ 
 const sistemas = [
+      {
+    nome: "Loja Cosmético 2.4 — Gestão & PDV Completo",
+    categoria: "comercio",
+    categoriaNome: "Comércio",
+    descricao: "Sistema completo para Perfumaria e Loja de Cosméticos em Dark Blue: PDV rápido com leitor de código de barras, controle de volume (ML/g) e margem de lucro, crediário parcelado, QR Code PIX na tela, Cupom Térmico 80mm, recibo WhatsApp e Relatório Mensal A4 em PDF.",
+    preco: "R$ 220,00 (Licença Única)",
+    video: "videos/Video_Apresentacao_Eloas_Completo_HD.mp4"
+  },
+
     {
         nome: "Sistema de Gestão & PDV - Loja de Roupas",
         categoria: "comercio",
