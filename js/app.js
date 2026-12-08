@@ -16,7 +16,7 @@ const sistemas = [
         categoria: "os",
         categoriaNome: "Ordem de Serviço",
         descricao: "Controle completo de OS para assistência de consoles, controles e PC gamer. Cadastro de clientes, status do reparo, garantia e impressão de recibos.",
-        preco: "R$ 189,00 (Licença Única)",
+        preco: "R$ 220,00 (Licença Única)",
         video: "videos/assistencia-games.mp4"
     },
     {
@@ -24,7 +24,7 @@ const sistemas = [
         categoria: "igreja",
         categoriaNome: "Igrejas",
         descricao: "Sistema completo para administração de igrejas: cadastro de membros, controle financeiro (dízimos e ofertas), emissão de carteirinhas e relatórios.",
-        preco: "R$ 199,00 (Licença Única)",
+        preco: "R$ 220,00 (Licença Única)",
         video: "videos/gestao-eclesiastica.mp4"
     },
     {
@@ -32,7 +32,7 @@ const sistemas = [
         categoria: "os",
         categoriaNome: "Ordem de Serviço",
         descricao: "Sistema ágil para emissão e controle de Ordens de Serviço, cadastro de clientes, orçamentos e histórico de atendimentos.",
-        preco: "R$ 169,00 (Licença Única)",
+        preco: "R$ 220,00 (Licença Única)",
         video: "videos/OS.mp4"
     },
     {
@@ -40,7 +40,7 @@ const sistemas = [
         categoria: "agendamento",
         categoriaNome: "Agendamentos",
         descricao: "Sistema completo para salões de beleza e barbearias. Agendamento de horários, controle de profissionais, comissões e caixa diário.",
-        preco: "R$ 169,00 (Licença Única)",
+        preco: "R$ 220,00 (Licença Única)",
         video: "videos/Salao_Barbearia.mp4"
     },
     {
@@ -48,7 +48,7 @@ const sistemas = [
         categoria: "os",
         categoriaNome: "Ordem de Serviço",
         descricao: "Gestão completa para eletricistas e empresas de manutenção elétrica: orçamentos, materiais, clientes e ordens de serviço.",
-        preco: "R$ 179,00 (Licença Única)",
+        preco: "R$ 220,00 (Licença Única)",
         video: "videos/Sistema_Eletrico.mp4"
     },
     {
@@ -56,7 +56,7 @@ const sistemas = [
         categoria: "comercio",
         categoriaNome: "Serviços & Comércio",
         descricao: "Sistema especializado para pintores e empresas de pintura: cálculo de metragem, orçamento de materiais, cronograma e recibos.",
-        preco: "R$ 179,00 (Licença Única)",
+        preco: "R$ 220,00 (Licença Única)",
         video: "videos/Apresentacao_Pro_Pintura.mp4"
     }
 ];
