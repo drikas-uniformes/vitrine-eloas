@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+      {
+        nome: "Eloa's OS Celulares 3.0 — Assistência Técnica Smartphones & Loja Mobile",
+        categoria: "os",
+        categoriaNome: "Ordem de Serviço",
+        descricao: "Sistema completo em Midnight Slate para Assistência Técnica de Celulares e Loja Mobile. Ordem de Serviço com IMEI 1/2 e senha, Checklist Técnico 14 pontos (Entrada/Saída), Vitrine de Seminovos e Trade-in, PDV com Leitor de Código de Barras, PDF A4 com QR Code PIX, Cupom Térmico 80mm, WhatsApp, Fluxo de Caixa e Backup USB.",
+        preco: "R$ 220,00 (Licença Única)",
+        video: "videos/video_demo_eloas_oscelulares.mp4"
+    },
+
               {
         nome: "Eloa's Soluções TI 2.1 — Assistência Técnica PC & Notebooks",
         categoria: "os",
