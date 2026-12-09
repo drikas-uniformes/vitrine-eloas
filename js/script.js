@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+              {
+        nome: "Eloa's Soluções TI 2.1 — Assistência Técnica PC & Notebooks",
+        categoria: "os",
+        categoriaNome: "Ordem de Serviço",
+        descricao: "Sistema completo em Dark Blue para Assistência Técnica de Informática, PC Gamer e Notebooks. Ordem de Serviço com Service Tag, PDV com leitor de código de barras, PIX QR Code automático, impressão térmica (58mm/80mm), PDF A4 e fluxo de caixa.",
+        preco: "R$ 220,00 (Licença Única)",
+        video: "videos/eloas_notebooks_2_1.mp4"
+    },
+
           {
         nome: "Eloa's OS Pro 3.0 — Assistência Técnica, PDV & Games",
         categoria: "os",
