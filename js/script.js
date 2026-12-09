@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+          {
+        nome: "PetPro Gestão 1.0 — Pet Shop & Banho e Tosa",
+        categoria: "pet",
+        categoriaNome: "Pet Shop & Banho e Tosa",
+        descricao: "Sistema completo em Dark Blue para Pet Shop, Banho e Tosa. Agenda com cálculo de comissão, Cadastro de Tutores e Pets, PDV/Estoque, Comprovante Térmico 80mm, QR Code PIX e Fluxo de Caixa. Sem mensalidades.",
+        preco: "R$ 220,00 (Licença Única)",
+        video: "videos/Apresentacao_Completa_PetPro_v1.mp4"
+    },
+
       {
         nome: "Eloa's OS Celulares 3.0 — Assistência Técnica Smartphones & Loja Mobile",
         categoria: "os",
