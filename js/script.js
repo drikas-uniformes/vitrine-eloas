@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+              {
+        nome: "Eloa's AutoGestor Pro 1.0 — Oficina Mecânica, Auto Elétrica & Estética",
+        categoria: "automotivo",
+        categoriaNome: "Oficina Mecânica & Auto Center",
+        descricao: "Sistema completo em Dark Blue para Oficinas Mecânicas, Auto Elétricas e Estética Automotiva. Ordem de Serviço com checklist, PDV com leitor de código de barras, Cupom Térmico 80mm e Orçamento PDF com QR Code PIX, controle de estoque, comissões de mecânicos, alertas de revisão via WhatsApp, Fluxo de Caixa e Relatórios Gerenciais.",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/VIDEO_DEMO_SINCRONIZADO.mp4"
+    },
+
           {
         nome: "PetPro Gestão 1.0 — Pet Shop & Banho e Tosa",
         categoria: "pet",
