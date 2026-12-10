@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+        {
+    nome: "Eloa's Lavação & Estética Pro 1.0 - Gestão para Lava-Rápido",
+    categoria: "automotivo",
+    categoriaNome: "Estética Automotiva & Lavação",
+    descricao: "Sistema completo em Dark Blue para Lavação e Estética Automotiva. Ordem de Lavagem com checklist de vistoria, controle de prisma/box, cadastro de clientes PF/PJ e veículos, cupom térmico 80mm com QR Code PIX e fluxo de caixa com balanço em PDF.",
+    preco: "R$ 220,00 (Licença Única)",
+    video: "videos/Apresentacao_Eloas_Lavacao.mp4"
+  },
+
       {
 nome: "Eloa's DiskGás & Água Pro 1.0 - Distribuidora de Água, Gás & Bebidas",
 categoria: "comercio",
