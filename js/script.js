@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
       {
+nome: "Eloa's DiskGás & Água Pro 1.0 - Distribuidora de Água, Gás & Bebidas",
+categoria: "comercio",
+categoriaNome: "Distribuidora de Água, Gás & Bebidas",
+descricao: "Sistema completo em Dark Blue para Distribuidoras de Água, Gás e Bebidas. PDV rápido com busca por telefone, controle de comodato (galões, botijões e cascos), estoque cheio/vazio, QR Code PIX na tela, cupom térmico 58mm/80mm, gestão de entregadores, fluxo de caixa e relatórios executivos em PDF. Sem mensalidade!",
+preco: "R$ 250,00 (Licença Única)",
+video: "videos/video_interativo_diskgas.mp4"
+},
+
+      {
         nome: "Eloa's LocaGestor Pro 1.0 - Locadora de Equipamentos & Ferramentas",
         categoria: "comercio",
         categoriaNome: "Locadora de Equipamentos & Ferramentas",
