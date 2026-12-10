@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+      {
+        nome: "Eloa's LocaGestor Pro 1.0 - Locadora de Equipamentos & Ferramentas",
+        categoria: "comercio",
+        categoriaNome: "Locadora de Equipamentos & Ferramentas",
+        descricao: "Sistema completo em Dark Blue para Locadoras de Equipamentos, Ferramentas Elétricas, Andaimes e Máquinas. Leitor e gerador automático de código de barras com etiqueta térmica, Cupom 80mm, Contrato PDF A4 com QR Code PIX, controle de diárias e alertas de atraso.",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_LocaGestor_Pro_FINAL.mp4"
+    },
+
               {
         nome: "Eloa's AutoGestor Pro 1.0 — Oficina Mecânica, Auto Elétrica & Estética",
         categoria: "automotivo",
