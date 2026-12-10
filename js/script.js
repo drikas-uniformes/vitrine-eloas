@@ -18,7 +18,8 @@ video: "videos/video_interativo_diskgas.mp4"
         categoriaNome: "Locadora de Equipamentos & Ferramentas",
         descricao: "Sistema completo em Dark Blue para Locadoras de Equipamentos, Ferramentas Elétricas, Andaimes e Máquinas. Leitor e gerador automático de código de barras com etiqueta térmica, Cupom 80mm, Contrato PDF A4 com QR Code PIX, controle de diárias e alertas de atraso.",
         preco: "R$ 250,00 (Licença Única)",
-        video: "videos/Apresentacao_Eloas_LocaGestor_Pro_FINAL.mp4"
+        video: "Apresentacao_Eloas_LocaGestor_Pro_FINAL.mp4",
+
     },
 
               {
