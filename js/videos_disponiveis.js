@@ -6,6 +6,7 @@ const videosDaPasta = [
   "eloas_notebooks_2_1.mp4",
   "eloas_os_pro_3.mp4",
   "gestao-eclesiastica.mp4",
+  "material_de_consrucao.mp4",
   "os.mp4",
   "salao_barbearia.mp4",
   "sistema_eletrico.mp4",
