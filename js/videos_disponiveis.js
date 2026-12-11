@@ -1,11 +1,13 @@
 const videosDaPasta = [
   "apresentacao_completa_petpro_v1.mp4",
   "apresentacao_eloas_locagestor_pro_final.mp4",
+  "apresentacao_eloasfood_pro.mp4",
   "apresentacao_pro_pintura.mp4",
   "assistencia-games.mp4",
   "eloas_notebooks_2_1.mp4",
   "eloas_os_pro_3.mp4",
   "gestao-eclesiastica.mp4",
+  "material_de_construcao.mp4",
   "os.mp4",
   "salao_barbearia.mp4",
   "sistema_eletrico.mp4",
