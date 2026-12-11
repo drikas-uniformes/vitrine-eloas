@@ -9,7 +9,7 @@ const sistemas = [
         categoriaNome: "Comercio & Vendas",
         descricao: "Sistema completo em Dark Blue para Matrail Construção e venda em deposito. calculadora metro cubico integrada e muito mais, PDV rapido com leitor de codigo de barras, Cupom Termico 80mm e Orcamento/Recibo PDF com QR Code PIX, controle de estoque, fluxo de caixa e relatorios gerenciais. Sem mensalidade!",
         preco: "R$ 250,00 (Licenca Unica)",
-        video: "material de consrução"
+        video: "material de consrução.mp4"
     },
         {
     nome: "Eloa's Lavação & Estética Pro 1.0 - Gestão para Lava-Rápido",
