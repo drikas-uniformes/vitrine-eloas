@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+{
+        nome: "EloasFood & Delivery",
+        categoria: "comercio",
+        categoriaNome: "Comercio & Vendas",
+        descricao: "Sistema completo em Dark Blue para marmitaria,pizzaria,açaiteria e lanchonete. balança integrada, cupom fiscal,pdv, PDV rapido com leitor de codigo de barras, Cupom Termico 80mm e Orcamento/Recibo PDF com QR Code PIX, controle de estoque, fluxo de caixa e relatorios gerenciais. Sem mensalidade!",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/apresentacao_eloasfood_pro.mp4"
+    },
+
         {
     nome: "Eloa's Lavação & Estética Pro 1.0 - Gestão para Lava-Rápido",
     categoria: "automotivo",
