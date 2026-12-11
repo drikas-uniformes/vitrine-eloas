@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+             {
+        nome: "Eloa's Food & Delivery Pro 1.0 - Gestão para Marmitaria, Pizzaria e Lanchonete",
+        categoria: "comercio",
+        categoriaNome: "Comercio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Delivery, Marmitaria, Pizzaria, Açaiteria e Lanchonete. PDV rápido com integração de balança (KG) e leitor de código de barras, taxa de entrega automática por bairro, controle de cozinha e entregas, estoque, caixa com QR Code PIX automático, impressão de cupom térmico 80mm e backup USB.",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_EloasFood_Pro.mp4"
+    },
+
          {
         nome: "Eloas Materiais de Construção",
         categoria: "comercio",
