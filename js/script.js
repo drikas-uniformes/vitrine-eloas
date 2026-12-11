@@ -27,7 +27,7 @@ video: "videos/video_interativo_diskgas.mp4"
         categoriaNome: "Locadora de Equipamentos & Ferramentas",
         descricao: "Sistema completo em Dark Blue para Locadoras de Equipamentos, Ferramentas Elétricas, Andaimes e Máquinas. Leitor e gerador automático de código de barras com etiqueta térmica, Cupom 80mm, Contrato PDF A4 com QR Code PIX, controle de diárias e alertas de atraso.",
         preco: "R$ 250,00 (Licença Única)",
-        video: "Apresentacao_Eloas_LocaGestor_Pro_FINAL.mp4",
+        video: "videos/apresentacao_eloas_locagestor_pro_final.mp4",
 
     },
 
@@ -37,7 +37,7 @@ video: "videos/video_interativo_diskgas.mp4"
         categoriaNome: "Oficina Mecânica & Auto Center",
         descricao: "Sistema completo em Dark Blue para Oficinas Mecânicas, Auto Elétricas e Estética Automotiva. Ordem de Serviço com checklist, PDV com leitor de código de barras, Cupom Térmico 80mm e Orçamento PDF com QR Code PIX, controle de estoque, comissões de mecânicos, alertas de revisão via WhatsApp, Fluxo de Caixa e Relatórios Gerenciais.",
         preco: "R$ 250,00 (Licença Única)",
-        video: "videos/VIDEO_DEMO_SINCRONIZADO.mp4"
+        video: "videos/video_demo_sincronizado.mp4"
     },
 
           {
@@ -46,7 +46,7 @@ video: "videos/video_interativo_diskgas.mp4"
         categoriaNome: "Pet Shop & Banho e Tosa",
         descricao: "Sistema completo em Dark Blue para Pet Shop, Banho e Tosa. Agenda com cálculo de comissão, Cadastro de Tutores e Pets, PDV/Estoque, Comprovante Térmico 80mm, QR Code PIX e Fluxo de Caixa. Sem mensalidades.",
         preco: "R$ 220,00 (Licença Única)",
-        video: "videos/Apresentacao_Completa_PetPro_v1.mp4"
+        video: "videos/apresentacao_completa_petpro_v1.mp4"
     },
 
       {
@@ -82,7 +82,7 @@ video: "videos/video_interativo_diskgas.mp4"
     categoriaNome: "Comércio",
     descricao: "Sistema completo para Perfumaria e Loja de Cosméticos em Dark Blue: PDV rápido com leitor de código de barras, controle de volume (ML/g) e margem de lucro, crediário parcelado, QR Code PIX na tela, Cupom Térmico 80mm, recibo WhatsApp e Relatório Mensal A4 em PDF.",
     preco: "R$ 220,00 (Licença Única)",
-    video: "videos/Video_Apresentacao_Eloas_Completo_HD.mp4"
+    video: "videos/video_apresentacao_eloas_completo_hd.mp4"
   },
 
     {
@@ -115,7 +115,7 @@ video: "videos/video_interativo_diskgas.mp4"
         categoriaNome: "Ordem de Serviço",
         descricao: "Sistema ágil para emissão e controle de Ordens de Serviço, cadastro de clientes, orçamentos e histórico de atendimentos.",
         preco: "R$ 220,00 (Licença Única)",
-        video: "videos/OS.mp4"
+        video: "videos/os.mp4"
     },
     {
         nome: "AgendaPro - Salão & Barbearia",
@@ -123,7 +123,7 @@ video: "videos/video_interativo_diskgas.mp4"
         categoriaNome: "Agendamentos",
         descricao: "Sistema completo para salões de beleza e barbearias. Agendamento de horários, controle de profissionais, comissões e caixa diário.",
         preco: "R$ 220,00 (Licença Única)",
-        video: "videos/Salao_Barbearia.mp4"
+        video: "videos/salao_barbearia.mp4"
     },
     {
         nome: "Sistema Elétrico & Serviços Técnicos",
@@ -131,7 +131,7 @@ video: "videos/video_interativo_diskgas.mp4"
         categoriaNome: "Ordem de Serviço",
         descricao: "Gestão completa para eletricistas e empresas de manutenção elétrica: orçamentos, materiais, clientes e ordens de serviço.",
         preco: "R$ 220,00 (Licença Única)",
-        video: "videos/Sistema_Eletrico.mp4"
+        video: "videos/sistema_eletrico.mp4"
     },
     {
         nome: "Pro Pintura - Gestão & Orçamentos",
@@ -139,7 +139,7 @@ video: "videos/video_interativo_diskgas.mp4"
         categoriaNome: "Serviços & Comércio",
         descricao: "Sistema especializado para pintores e empresas de pintura: cálculo de metragem, orçamento de materiais, cronograma e recibos.",
         preco: "R$ 220,00 (Licença Única)",
-        video: "videos/Apresentacao_Pro_Pintura.mp4"
+        video: "videos/apresentacao_pro_pintura.mp4"
     }
 ];
 
