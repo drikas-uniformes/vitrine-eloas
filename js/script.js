@@ -9,7 +9,8 @@ const sistemas = [
         categoriaNome: "Comercio & Vendas",
         descricao: "Sistema completo em Dark Blue para Material Construção e venda em deposito. calculadora metro cubico integrada e muito mais, PDV rapido com leitor de codigo de barras.",
         preco: "R$ 250,00 (Licença Única)",
-        video: "material_de_construcao.mp4.mp4"
+        video: "videos/material_de_construcao.mp4"
+
     },
       
         {
