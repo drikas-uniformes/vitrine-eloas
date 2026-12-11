@@ -9,7 +9,7 @@ const sistemas = [
         categoriaNome: "Comercio & Vendas",
         descricao: "Sistema completo em Dark Blue para Delivery, Marmitaria, Pizzaria, Açaiteria e Lanchonete. PDV rápido com integração de balança (KG) e leitor de código de barras, taxa de entrega automática por bairro, controle de cozinha e entregas, estoque, caixa com QR Code PIX automático, impressão de cupom térmico 80mm e backup USB.",
         preco: "R$ 250,00 (Licença Única)",
-        video: "videos/Apresentacao_EloasFood_Pro.mp4"
+        video: "videos/apresentacao_eloasfood_pro.mp4"
     },
 
          {
