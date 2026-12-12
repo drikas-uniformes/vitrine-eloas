@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Ótica & Relojoaria Pro 1.0",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Óticas, Laboratórios Ópticos, Relojoarias e Joalherias. Ficha completa de Receitas Ópticas (Longe, Perto, DNP, DP, Adição e Altura Pupilar), O.S. dupla para Laboratório Óptico e Bancada de Relojoaria (bateria, vedação e revisão), PDV com leitor de código de barras, QR Code PIX na tela, Crediário Próprio com Carnê em PDF A4, Cupom Térmico 80mm, Certificado de Garantia, WhatsApp Web direto, Fluxo de Caixa com senha administrativa e Backup automático. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 300,00 (Licenca Unica)",
+        video: "videos/video_demonstracao_francisca.mp4"
+    },
+
+{
         nome: "Eloa's Almoxarifado Pro",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
