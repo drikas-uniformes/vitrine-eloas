@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+{
+        nome: "Eloa's Almoxarifado Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Almoxarifado, Materiais Elétricos, Construção, Ferramentas & EPIs. 100% Offline, Gerador Automático de Código de Barras EAN-13, Endereçamento (Corredor/Prateleira/Bin-Box), Cupom Térmico 80mm com Assinatura, Cautela de Ferramentas, Inventário Executivo PDF A4 e Backup 1-Clique. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/demo_eloas_almoxarifado_pro.mp4"
+    },
+
              {
         nome: "Eloa's Food & Delivery Pro 1.0 - Gestão para Marmitaria, Pizzaria e Lanchonete",
         categoria: "comercio",
