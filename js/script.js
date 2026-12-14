@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Gestão Profissional — Ateliê de Corte & Costura e Facção",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Ateliês de Costura Sob Medida, Oficinas de Confecção, Facções Têxteis e Reformas de Roupas. Pedidos sob medida com ficha completa de 8 medidas, controle de lotes de facção com grade do P ao GG, leitor e gerador automático de código de barras, cupom térmico 80mm com QR Code PIX, fluxo de caixa com relatórios A4 em PDF, 100% offline e backup com 1 clique. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 300,00 (Licenca Unica)",
+        video: "videos/apresentacao_sistema_atelie_faccao.mp4"
+    },
+
+{
         nome: "Eloa's Ótica & Relojoaria Pro 1.0",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
