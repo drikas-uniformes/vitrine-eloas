@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "EloasImobPro - Gestão de Imóveis, Kitnets & Temporada",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Imobiliárias, Locação de Kitnets, Casas, Apartamentos e Aluguel de Temporada. 100% Offline no Windows, Cadastro Completo com Quartos/m²/Ambientes, Contratos Mensais e Reservas de Temporada com Parcelas Automáticas, Cobrança PIX na Impressora Térmica 80mm com QR Code, Recibos A4 e Relatórios Gerenciais Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 300,00 (Licenca Unica)",
+        video: "videos/demonstracao_sistema.mp4"
+    },
+
+{
         nome: "Gestão Profissional — Ateliê de Corte & Costura e Facção",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
