@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's TecPro - Assistência Técnica & Refrigeração",
+        categoria: "os",
+        categoriaNome: "Ordem de Serviço (OS)",
+        descricao: "Sistema completo em Dark Blue para Assistência Técnica Geral, Refrigeração, Ar-Condicionado, Linha Branca, Eletrônica e Informática. Sistema 100% offline sem mensalidades; Laudo Técnico Fotográfico em PDF A4; Conexão direta com celular via QR Code Wi-Fi para envio de fotos da bancada; Campos técnicos exclusivos para Refrigeração (Gás Refrigerante, BTUs, Pressão PSI e Voltagem); Leitor e Gerador de Código de Barras para peças sem etiqueta; Impressão de Comprovante Térmico 80mm; QR Code PIX automático no orçamento; Controle de Caixa e envio rápido pelo WhatsApp. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/apresentacao_eloas_tecpro.mp4"
+    },
+
+{
         nome: "EloasImobPro - Gestão de Imóveis, Kitnets & Temporada",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
