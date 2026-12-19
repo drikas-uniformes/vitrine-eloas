@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Vidraçaria & Serralheria Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Vidraçarias, Serralherias e Esquadrias de Alumínio. Orçamentos sob medida com cálculo automático em m², controle de prazos de entrega e instalação, PDF profissional com logomarca e QR Code PIX, envio direto no WhatsApp, cadastro de clientes, catálogo de vidros e ferragens, caixa financeiro e login com senha. 100% offline sem mensalidade. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/apresentacao_eloas_vidracaria_pro.mp4"
+    },
+
+{
         nome: "Eloa's TecPro - Assistência Técnica & Refrigeração",
         categoria: "os",
         categoriaNome: "Ordem de Serviço (OS)",
