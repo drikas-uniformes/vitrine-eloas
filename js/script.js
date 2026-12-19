@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Vidraçaria & Serralheria Pro (App Celular PWA)",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Vidraçarias, Serralherias e Esquadrias de Alumínio (Android e iPhone). Aplicativo mobile (PWA) para fazer orçamentos sob medida (m²) direto no celular na casa do cliente ou na obra. Calcula largura x altura automaticamente, envia o orçamento detalhado no WhatsApp com 1 toque, gerencia clientes, prazos, tabela de vidros/ferragens e chave PIX. Instala na tela inicial do Android e iPhone e funciona 100% offline sem mensalidade. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/apresentacao_app_celular_vidracaria_pro.mp4"
+    },
+
+{
         nome: "Eloa's Vidraçaria & Serralheria Pro",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
