@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Gesso Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Gesseiros, Drywall, Sancas, Forros e Acabamentos. Cálculo automático por m² e Metro Linear (sancas/tabicas), controle de estoque com alerta mínimo, relatório de balanço financeiro (lucro líquido real), cadastro completo de clientes com busca de CEP, equipe/funcionários com PIX, cupom térmico 80mm, login com senha e banco SQLite blindado que roda em qualquer Windows. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/apresentacao_eloas_gesso_pro.mp4"
+    },
+
+{
         nome: "Eloa's Vidraçaria & Serralheria Pro (App Celular PWA)",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
