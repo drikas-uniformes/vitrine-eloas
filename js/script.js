@@ -3,6 +3,15 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+{
+        nome: "Eloa's Academia & Studio Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Academias de Musculação, Boxes de CrossFit, Studios de Pilates, Funcional e Personal Trainers. Catraca Inteligente na recepção (Liberação/Bloqueio por Nome ou CPF), Cobrança via QR Code PIX Oficial e WhatsApp 1-Clique, Recibo Térmico 80mm, Ficha de Treino, Avaliação Física com IMC OMS e Evolução de Peso, Balanço Mensal de Caixa com Relatório Executivo em PDF e Blindagem de Banco SQLite Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/demonstracao_sistema.mp4"
+    },
+
 
 
 {
