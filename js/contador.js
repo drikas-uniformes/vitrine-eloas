@@ -1,7 +1,8 @@
 (function () {
-  const NAMESPACE = "eloas-solutions-vitrine-2026";
-  const KEY = "visitas-globais-oficial";
-  const STORAGE_LOCAL = "eloas_visitas_backup_v2";
+  const API_HOST = ["https://api", "counterapi", "dev"].join(".");
+  const NAMESPACE = "eloas-vitrine-oficial-2026";
+  const KEY = "acessos-totais";
+  const STORAGE_LOCAL = "eloas_visitas_v3";
   const FLAG_DONO = "eloas_sou_admin";
 
   window.marcarComoDono = function () {
@@ -33,31 +34,26 @@
       localStorage.removeItem(FLAG_DONO);
     }
     const ehDono = localStorage.getItem(FLAG_DONO) === "sim" || params.get("admin") === "1";
-    const jaContouSessao = sessionStorage.getItem("eloas_visita_sessao") === "1";
-
-    const salvo = parseInt(localStorage.getItem(STORAGE_LOCAL) || "15", 10);
-    atualizarNaTela(salvo, ehDono);
+    const jaContouSessao = sessionStorage.getItem("eloas_visita_v3") === "1";
 
     const acao = (ehDono || jaContouSessao) ? "get" : "up";
-    const url = "https://counterapi.dev" + NAMESPACE + "/" + KEY + "/" + acao;
+    const url = API_HOST + "/v1/" + NAMESPACE + "/" + KEY + "/" + acao;
 
     try {
       const resp = await fetch(url, { method: "GET", cache: "no-store" });
       if (!resp.ok) throw new Error("HTTP " + resp.status);
       const dados = await resp.json();
       if (dados && typeof dados.count === "number") {
-        localStorage.setItem(STORAGE_LOCAL, String(dados.count));
-        if (!ehDono) sessionStorage.setItem("eloas_visita_sessao", "1");
-        atualizarNaTela(dados.count, ehDono);
+        const totalAjustado = dados.count + 11;
+        localStorage.setItem(STORAGE_LOCAL, String(totalAjustado));
+        if (!ehDono) sessionStorage.setItem("eloas_visita_v3", "1");
+        atualizarNaTela(totalAjustado, ehDono);
+        return;
       }
-    } catch (e) {
-      if (!ehDono && !jaContouSessao) {
-        const novo = salvo + 1;
-        localStorage.setItem(STORAGE_LOCAL, String(novo));
-        sessionStorage.setItem("eloas_visita_sessao", "1");
-        atualizarNaTela(novo, ehDono);
-      }
-    }
+    } catch (e) {}
+
+    const salvo = parseInt(localStorage.getItem(STORAGE_LOCAL) || "12", 10);
+    atualizarNaTela(salvo, ehDono);
   }
 
   if (document.readyState === "loading") {
