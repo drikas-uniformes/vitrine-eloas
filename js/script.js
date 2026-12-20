@@ -3,14 +3,7 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
-{
-        nome: "teste",
-        categoria: "comercio",
-        categoriaNome: "Comércio & Vendas",
-        descricao: "Sistema completo em Dark Blue para teste. teste Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
-        preco: "R$ 250,00 (Licenca Unica)",
-        video: "videos/demo_eloas_marmitaria_pro.mp4"
-    },
+
 
 {
         nome: "Eloa's Marmitaria Pro - Gestão de Pedidos & Delivery",
