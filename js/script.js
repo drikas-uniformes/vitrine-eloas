@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Marmitaria Pro - Gestão de Pedidos & Delivery",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Marmitarias, Restaurantes, Delivery de Refeições, Cozinhas Industriais e Lanchonetes. Central de Pedidos Balcão e Delivery com cálculo de troco, Impressão Térmica 80mm (48 colunas), Cadastro de Clientes com taxa automática por bairro, Cardápio por tamanhos (P, M, G, Executiva e Bebidas), Fechamento de Caixa (PIX, Dinheiro e Cartões), Balanço Mensal de Entradas e Saídas com Relatório Executivo em PDF, Login com senha personalizável e Backup opcional para Pen Drive ou HD Externo. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/demo_eloas_marmitaria_pro.mp4"
+    },
+
+{
         nome: "Eloa's Gesso Pro",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
