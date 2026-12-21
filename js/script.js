@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Cuidador Pro + App Mobile",
+        categoria: "saude",
+        categoriaNome: "Saúde & Clínicas",
+        descricao: "Sistema completo em Dark Blue para Cuidadores de Idosos, Home Care, Enfermagem e Clínicas de Repouso. Sistema completo para computador + aplicativo mobile para celular, agenda de medicamentos, prontuário digital, check-in diário, relatórios completos e licença vitalícia sem mensalidades Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/video_demonstracao_eloas_care_pro.mp4"
+    },
+
+{
         nome: "Eloa's Cuidador Pro",
         categoria: "saude",
         categoriaNome: "Saúde & Clínicas",
