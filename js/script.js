@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Cuidador Pro",
+        categoria: "saude",
+        categoriaNome: "Saúde & Clínicas",
+        descricao: "Sistema completo em Dark Blue para Cuidadores de Idosos, Home Care e Casas de Repouso. Prontuario Completo com Busca Nacional de CEP, Controle Rigoroso de Medicamentos e Estoque, Diario de Bordo com Sinais Vitais e Passagem de Plantao, Agenda Medica, Escala de Cuidadores, Fluxo de Caixa com Gerador Oficial de QR Code PIX e Cupom Termico, Relatorios Executivos PDF A4, QR Code de Emergencia, Robo Vigilante e Detetive de Tela Autoajustavel. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/video_demonstracao_eloas_care_pro.mp4"
+    },
+
+{
         nome: "Eloas Odonto Pro",
         categoria: "saude",
         categoriaNome: "Saúde & Clínicas",
