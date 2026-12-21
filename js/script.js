@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloas Odonto Pro",
+        categoria: "saude",
+        categoriaNome: "Saúde & Clínicas",
+        descricao: "Sistema completo em Dark Blue para Denstistas e esteticas Bucal. todas funcionabilidades do dia a dia, e sem mensalidade Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/video_apresentacao_eloasodontopro.mp4"
+    },
+
+{
         nome: "Eloa's Academia & Studio Pro",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
