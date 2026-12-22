@@ -13,6 +13,15 @@ const sistemas = [
     },
 
 {
+        nome: "Eloa's Depósitos Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Depósitos de Bebidas, Materiais de Construção, Distribuidoras e Comércio Geral. PDV rápido com leitor de código de barras, cupom térmico 80mm com QR Code PIX, controle de estoque mínimo, cadastro de clientes com buscador nacional de CEP offline/online, controle de fiado e crediário, fluxo de caixa completo e relatórios em PDF A4. Ativação vitalícia sem mensalidades. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/demonstracao_sistema.mp4"
+    },
+
+{
         nome: "Eloas Assistência Técnica de TV & Som Pro",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
