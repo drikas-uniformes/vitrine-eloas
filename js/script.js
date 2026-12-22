@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloas Assistência Técnica de TV & Som Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Assistência Técnica de TVs (LED, OLED, QLED), Caixas Amplificadas, Receivers, Home Theater e Eletrônica. Ordens de Serviço com Checklist Visual de Avarias na Entrada, Impressão O.S. PDF A4 em 2 Vias, Controle de Garantia, Estoque de Peças e Barramentos LED com Leitor de Código de Barras (BIP) e Alerta de Estoque Mínimo, PDV Balcão com Cupom Térmico 80mm e QR Code PIX Oficial, Cadastro de Clientes com Busca Automática de CEP Nacional e WhatsApp, Relatório Executivo de Balanço de Caixa PDF A4 com Gráficos e Backup em 1 Clique. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/demonstracao_sistema.mp4"
+    },
+
+{
         nome: "Eloa's Cuidador Pro + App Mobile",
         categoria: "saude",
         categoriaNome: "Saúde & Clínicas",
