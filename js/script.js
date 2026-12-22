@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Depósitos - Sistema de Gestão, PDV e Estoque Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Depósito de Bebidas, Distribuidora de Água e Gás e Conveniências. PDV rápido com leitor de código de barras, controle de fiado por cliente, fluxo de caixa, balanço e relatórios, recibo em impressora térmica com QR Code PIX e backup. Licença vitalícia sem mensalidades! Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/apresentacao_eloas_depositos_vitrine.mp4"
+    },
+
+{
         nome: "Sistema de Gestão e Ordem de Serviço para Eletrônica (TVs e Som)",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
