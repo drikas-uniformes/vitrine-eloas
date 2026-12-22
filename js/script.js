@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Sistema de Gestão e Ordem de Serviço para Eletrônica (TVs e Som)",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Assistência Técnica de TVs, Som e Eletrônicos em Geral. Controle completo de Ordem de Serviço (OS), orçamento com impressão e QR Code PIX, controle de estoque de peças, fluxo de caixa e garantia. Licença vitalícia sem mensalidades! Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/video_comercial_com_audio_eloas_20261222_135708.mp4"
+    },
+
+{
         nome: "Eloa's Depósitos Pro",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
