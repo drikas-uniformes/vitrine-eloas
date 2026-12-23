@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "ELOA'S COMPONENTES ELETRÔNICOS — Gestão, Lotes & PDV",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Lojas de Componentes Eletrônicos, Assistências Técnicas e Distribuidores. PDV Caixa Rápido estilo supermercado, controle de estoque por Lote e PIB (Part Number), localização exata por Bloco/Gaveta, cupom térmico 80mm/58mm com QR Code PIX oficial e autenticidade, histórico com reimpressão, cadastro completo de Clientes PF/PJ e Fornecedores com CEP offline/online, Contas a Pagar e Relatórios Executivos em formato Livro PDF com divisórias. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/demonstracao_eloas_componentes.mp4"
+    },
+
+{
         nome: "Eloa's Refrigeração & Linha Branca 3.0 — Gestão de Assistência Técnica",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
