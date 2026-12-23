@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Refrigeração & Linha Branca 3.0 — Gestão de Assistência Técnica",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Assistência Técnica e Manutenção de Refrigeração e Linha Branca (Geladeiras, Freezers, Micro-ondas e Máquinas de Lavar). Ordem de Serviço completa com peças vinculadas, diagnóstico técnico e garantia; Laudo e Orçamento executivo em PDF A4 com QR Code PIX integrado; Envio direto da OS para o WhatsApp do cliente com 1 clique; PDV de Balcão rápido com leitura de código de barras (bip), baixa automática no estoque e Cupom Térmico 80mm com QR Code PIX; Controle completo de estoque de peças (sensores, magnetrons, eletrobombas, gases) com margem de lucro; Cadastro de clientes com busca automática de endereço pelo CEP e máscaras de CPF/CNPJ; Histórico de eletrodomésticos por cliente (marca, modelo, voltagem, série/gás); Fluxo de Caixa com Balanço Financeiro executivo em PDF; Sistema offline blindado com licença vitalícia e sem mensalidades. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/apresentacao_eloas_linhabranca_vitrine.mp4"
+    },
+
+{
         nome: "Eloa's Depósitos - Sistema de Gestão, PDV e Estoque Pro",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
