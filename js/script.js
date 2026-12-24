@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloas_Agro - Sistema Completo para Agropecuária & Pet Shop",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para PDV ágil com leitor de código de barras (bip), venda de ração em saco fechado e fracionada a granel (Kg), controle de lote e validade, estoque integrado ao fluxo de caixa, cadastro completo de clientes/produtores rurais e fornecedores com busca de CEP online/offline, cupom térmico 80mm com QR Code e relatórios executivos em PDF A4.. Agropecuária, Casa de Rações, Pet Shop e Produtos Veterinários Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/demonstracao_sistema.mp4"
+    },
+
+{
         nome: "ELOA'S COMPONENTES ELETRÔNICOS — Gestão, Lotes & PDV",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
