@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloas Games Pro — Gestão Completa para Assistência Técnica & Loja Gamer",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Assistência Técnica de Videogames, Controles, PC Gamer e Lojas de Games. Ordens de Serviço com Laudo Técnico e Catálogo de Consoles (PS5, Xbox, Switch, PC Gamer), Alerta Automático de Bancada (+10 dias), Controle de Estoque Crítico, QR Code PIX Instantâneo, Fluxo de Caixa Completo e Envio de Relatórios PDF A4 no WhatsApp Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/apresentacao_eloas_games_pro_20261226_172645.mp4"
+    },
+
+{
         nome: "Eloa's Estética Clínica Pro 3.0 — Gestão de Estética, Depilação & Harmonização",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
