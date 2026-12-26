@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Impreitiro e ramso de atividades",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para inpremteiroa. calculadora por metro cubico, e outras funcções Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/apresentacao_eloas_empreiteiro_pro_20261226_185422.mp4"
+    },
+
+{
         nome: "Eloas Games Pro — Gestão Completa para Assistência Técnica & Loja Gamer",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
