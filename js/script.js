@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Estética Clínica Pro 3.0 — Gestão de Estética, Depilação & Harmonização",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Clínicas de Estética Avançada, Depilação a Laser, Harmonização Facial, Biomedicina Esteta e Spas. Agenda por Cabine e Profissional, Prontuário Completo de Pacientes, Ficha de Anamnese Digital + Rastreabilidade de Lote ANVISA e Termo de Consentimento em PDF A4, Controle de Pacotes e Sessões, Fluxo de Caixa com Cálculo Automático de Comissões, Cupom Térmico 80mm com QR Code PIX e Tour Guiado Narrado (Funciona 100% Offline sem Mensalidade) Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 300,00 (Licenca Unica)",
+        video: "videos/demonstracao_sistema.mp4"
+    },
+
+{
         nome: "Eloas_Agro - Sistema Completo para Agropecuária & Pet Shop",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
