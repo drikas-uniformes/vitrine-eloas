@@ -4,7 +4,7 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
-        nome: "Impreitiro e ramso de atividades",
+        nome: "empreitiro e ramo de atividades",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
         descricao: "Sistema completo em Dark Blue para inpremteiroa. calculadora por metro cubico, e outras funcções Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
