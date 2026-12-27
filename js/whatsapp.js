@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
+    var destino = "https://wa.me/5547999077145";
     function arrumarBotoes() {
-        var links = document.querySelectorAll('a[href*="wa.me"], a[href*="whatsapp"], .btn-whatsapp, .whatsapp-float');
-        links.forEach(function (el) {
+        document.querySelectorAll('a[href*="wa.me"], a[href*="whatsapp"], .btn-whatsapp, .whatsapp-float').forEach(function (el) {
             var msg = "Olá! Tenho interesse nos sistemas da Eloa's Solutions.";
             if (el.href && el.href.indexOf("text=") !== -1) {
                 try {
@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     if (parte) msg = decodeURIComponent(parte);
                 } catch (e) {}
             }
-            el.href = "https://api.whatsapp.com/send?phone=5547999077145&text=" + encodeURIComponent(msg);
+            el.href = destino + "?text=" + encodeURIComponent(msg);
             el.target = "_blank";
             el.rel = "noopener noreferrer";
         });
