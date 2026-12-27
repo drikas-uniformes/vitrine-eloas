@@ -3,7 +3,7 @@
     const MEU_WHATSAPP = "5547997788107";
 
     function corrigirTodosOsBotoesWhatsApp() {
-        const links = document.querySelectorAll('a.btn-whatsapp, a#whats-flutuante, a[href*="whatsapp"], a[href*="wa.me"]');
+        const links = document.querySelectorAll('a.btn-whatsapp, a#whats-flutuante, a[href*="whatsapp"], a[href*="https://wa.me/5547999077145/5547999077145"]');
 
         links.forEach(function (link) {
             const card = link.closest(".sistema-card");
