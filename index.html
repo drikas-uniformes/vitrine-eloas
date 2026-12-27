@@ -4,61 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ELOA'S SOLUTIONS | Softwares & Sistemas de Gestão Sem Mensalidade</title>
-    <meta name="description" content="Sistemas de gestão e Ordem de Serviço para PC com licença vitalícia, sem mensalidade, funcionamento offline e suporte via WhatsApp.">
+    <meta name="description" content="Softwares, Sistemas de Gestão & Ordem de Serviço para PC — Licença Vitalícia, Sem Mensalidade, Funcionamento Offline.">
     <link rel="icon" type="image/png" href="logo.png">
-    <script src="js/blindagem.js"></script>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
         body { background-color: #0b1320; color: #ffffff; line-height: 1.6; }
-        header { position: relative; background: linear-gradient(180deg, #070d17 0%, #0b1320 100%); padding: 45px 20px 35px 20px; text-align: center; border-bottom: 2px solid #e11d48; box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5); }
-        .logo-topo-direita { position: absolute; top: 22px; right: 28px; width: 72px; height: 72px; border-radius: 16px; border: 1.5px solid rgba(0, 210, 255, 0.45); box-shadow: 0 0 20px rgba(0, 210, 255, 0.25); object-fit: cover; transition: transform 0.25s ease, box-shadow 0.25s ease; z-index: 10; }
-        .logo-topo-direita:hover { transform: scale(1.07); box-shadow: 0 0 28px rgba(0, 210, 255, 0.5); }
-        .selo-destaque { display: inline-block; background: rgba(0, 210, 255, 0.12); color: #00d2ff; border: 1px solid rgba(0, 210, 255, 0.35); padding: 5px 16px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.5px; margin-bottom: 12px; }
-        header h1 { font-size: 2.3rem; font-weight: 800; color: #22d3ee; letter-spacing: 1.5px; text-shadow: 0 2px 15px rgba(34, 211, 238, 0.25); margin-bottom: 8px; }
-        header p.subtitulo { font-size: 1.05rem; color: #cbd5e1; max-width: 700px; margin: 0 auto 18px auto; }
-        .contato-topo { display: inline-flex; align-items: center; gap: 8px; background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.4); color: #4ade80; padding: 8px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1.05rem; transition: all 0.2s ease; }
-        .contato-topo:hover { background: rgba(34, 197, 94, 0.22); transform: translateY(-2px); }
-        .beneficios { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; padding: 16px 20px; background-color: #0f1a2c; border-bottom: 1px solid #1e293b; font-size: 0.9rem; color: #94a3b8; }
-        .beneficios span { display: flex; align-items: center; gap: 6px; }
-        .filtros { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; padding: 28px 15px 15px 15px; }
+        header { position: relative; background: linear-gradient(180deg, #060b14 0%, #0b1320 100%); padding: 42px 20px 32px 20px; text-align: center; border-bottom: 2px solid #dc2626; box-shadow: 0 4px 25px rgba(0, 0, 0, 0.55); }
+        .logo-topo-direita { position: absolute; top: 20px; right: 26px; width: 74px; height: 74px; border-radius: 16px; border: 1.5px solid rgba(0, 210, 255, 0.5); box-shadow: 0 0 22px rgba(0, 210, 255, 0.28); object-fit: cover; transition: transform 0.25s ease, box-shadow 0.25s ease; z-index: 20; }
+        .logo-topo-direita:hover { transform: scale(1.07); box-shadow: 0 0 30px rgba(0, 210, 255, 0.55); }
+        .selo-topo { display: inline-block; background: rgba(0, 210, 255, 0.12); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35); padding: 4px 16px; border-radius: 20px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.6px; margin-bottom: 10px; }
+        header h1 { font-size: 2.35rem; font-weight: 800; color: #22d3ee; letter-spacing: 1.5px; text-shadow: 0 2px 15px rgba(34, 211, 238, 0.25); margin-bottom: 8px; }
+        header p.subtitulo { font-size: 1.05rem; color: #cbd5e1; max-width: 740px; margin: 0 auto 16px auto; }
+        .contato-topo { display: inline-flex; align-items: center; gap: 8px; background: rgba(34, 197, 94, 0.14); border: 1px solid rgba(34, 197, 94, 0.45); color: #4ade80; padding: 8px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1.05rem; transition: all 0.2s ease; }
+        .contato-topo:hover { background: rgba(34, 197, 94, 0.25); transform: translateY(-2px); }
+        .faixa-vantagens { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; padding: 14px 20px; background-color: #0e1829; border-bottom: 1px solid #1e293b; font-size: 0.9rem; color: #94a3b8; font-weight: 500; }
+        .filtros { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; padding: 26px 15px 14px 15px; }
         .btn-filtro { background-color: #162236; color: #e2e8f0; border: 1px solid #263652; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-size: 0.95rem; font-weight: 600; transition: all 0.2s ease; }
-        .btn-filtro:hover, .btn-filtro.ativo { background-color: #0284c7; color: #ffffff; border-color: #38bdf8; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35); }
+        .btn-filtro:hover, .btn-filtro.ativo { background-color: #0284c7; color: #ffffff; border-color: #38bdf8; box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35); }
         .container { max-width: 1320px; margin: 0 auto; padding: 20px; }
         .grid-sistemas { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 24px; }
-        .card { background-color: #111c2e; border: 1px solid #1e2f4d; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; }
-        .card:hover { transform: translateY(-5px); border-color: #00d2ff; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45); }
-        .card video { width: 100%; height: 215px; background-color: #000; object-fit: cover; border-bottom: 1px solid #1e2f4d; }
-        .card-body { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; }
-        .tag-categoria { display: inline-block; align-self: flex-start; background-color: rgba(2, 132, 199, 0.2); color: #38bdf8; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; letter-spacing: 0.5px; }
-        .card h3 { font-size: 1.25rem; color: #f8fafc; margin-bottom: 8px; }
-        .card p { font-size: 0.92rem; color: #94a3b8; margin-bottom: 18px; flex-grow: 1; }
-        .card-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px solid #1e293b; }
+        .card, .sistema-card, .produto-card { background-color: #111c2e; border: 1px solid #1e2f4d; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; }
+        .card:hover, .sistema-card:hover, .produto-card:hover { transform: translateY(-5px); border-color: #00d2ff; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45); }
+        .card video, .sistema-card video, .produto-card video { width: 100%; height: 215px; background-color: #000000; object-fit: cover; border-bottom: 1px solid #1e2f4d; }
+        .card-body, .card-content, .info { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; }
+        .tag-categoria, .categoria, .badge { display: inline-block; align-self: flex-start; background-color: rgba(2, 132, 199, 0.2); color: #38bdf8; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
+        .card h3, .sistema-card h3, .produto-card h3 { font-size: 1.25rem; color: #f8fafc; margin-bottom: 8px; }
+        .card p, .sistema-card p, .produto-card p { font-size: 0.92rem; color: #94a3b8; margin-bottom: 16px; flex-grow: 1; }
+        .card-footer, .preco-box { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px solid #1e293b; }
         .preco { font-size: 1.15rem; font-weight: 800; color: #4ade80; }
-        .btn-zap-card { background-color: #16a34a; color: #fff; text-decoration: none; padding: 9px 16px; border-radius: 8px; font-size: 0.9rem; font-weight: 700; transition: background 0.2s; }
-        .btn-zap-card:hover { background-color: #15803d; }
+        .btn-zap-card, .btn-comprar { background-color: #16a34a; color: #ffffff; text-decoration: none; padding: 9px 16px; border-radius: 8px; font-size: 0.9rem; font-weight: 700; transition: background 0.2s; }
+        .btn-zap-card:hover, .btn-comprar:hover { background-color: #15803d; }
         .whatsapp-float { position: fixed; bottom: 22px; right: 22px; background-color: #22c55e; color: #ffffff; padding: 12px 20px; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 0.95rem; box-shadow: 0 4px 18px rgba(34, 197, 94, 0.45); z-index: 999; display: flex; align-items: center; gap: 8px; transition: transform 0.2s ease; }
         .whatsapp-float:hover { transform: scale(1.05); background-color: #16a34a; }
-        footer { text-align: center; padding: 30px 20px; margin-top: 40px; background-color: #070d17; border-top: 1px solid #1e293b; color: #64748b; font-size: 0.9rem; }
+        footer { text-align: center; padding: 28px 20px; margin-top: 40px; background-color: #060b14; border-top: 1px solid #1e293b; color: #64748b; font-size: 0.9rem; }
         @media (max-width: 768px) {
-            .logo-topo-direita { position: static; display: block; margin: 0 auto 15px auto; width: 64px; height: 64px; }
-            header h1 { font-size: 1.7rem; }
+            .logo-topo-direita { position: static; display: block; margin: 0 auto 14px auto; width: 64px; height: 64px; }
+            header h1 { font-size: 1.75rem; }
             .grid-sistemas { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
-
     <header>
         <img src="logo.png" alt="Logo Eloa's Solutions" class="logo-topo-direita">
-        <div class="selo-destaque">⚡ PAGAMENTO ÚNICO • SEM MENSALIDADE • USO OFFLINE</div>
+        <div class="selo-topo">⚡ PAGAMENTO ÚNICO • SEM MENSALIDADE • USO OFFLINE</div>
         <h1>ELOA'S SOLUTIONS</h1>
-        <p class="subtitulo">Softwares, Sistemas de Gestão & Ordem de Serviço para PC — Rápidos, leves e prontos para trabalhar sem depender de internet</p>
+        <p class="subtitulo">Softwares, Sistemas de Gestão & Ordem de Serviço para PC — Sem Mensalidade</p>
         <a href="https://wa.me" target="_blank" class="contato-topo">
             📱 WhatsApp Business: (47) 99778-8107
         </a>
     </header>
 
-    <div class="beneficios">
+    <div class="faixa-vantagens">
         <span>✅ Licença Vitalícia</span>
         <span>✅ Funciona 100% Sem Internet</span>
         <span>✅ Sem Travamentos</span>
@@ -66,34 +63,48 @@
     </div>
 
     <div class="filtros">
-        <button class="btn-filtro ativo" onclick="filtrar('todos', this)">Todos os Sistemas</button>
-        <button class="btn-filtro" onclick="filtrar('Ordem de Serviço', this)">Ordem de Serviço</button>
-        <button class="btn-filtro" onclick="filtrar('Igrejas', this)">Igrejas</button>
-        <button class="btn-filtro" onclick="filtrar('Comércio & Vendas', this)">Comércio</button>
-        <button class="btn-filtro" onclick="filtrar('Agendamentos', this)">Agendamentos</button>
+        <button class="btn-filtro ativo" onclick="filtrarSistemas('todos', this)">Todos os Sistemas</button>
+        <button class="btn-filtro" onclick="filtrarSistemas('Ordem de Serviço', this)">Ordem de Serviço</button>
+        <button class="btn-filtro" onclick="filtrarSistemas('Igrejas', this)">Igrejas</button>
+        <button class="btn-filtro" onclick="filtrarSistemas('Comércio', this)">Comércio</button>
+        <button class="btn-filtro" onclick="filtrarSistemas('Agendamentos', this)">Agendamentos</button>
     </div>
 
     <main class="container">
-        <div id="vitrine-sistemas" class="grid-sistemas"></div>
+        <div id="vitrine" class="grid-sistemas"></div>
+        <div id="vitrine-sistemas" class="grid-sistemas" style="display:none;"></div>
+        <div id="lista-sistemas" class="grid-sistemas" style="display:none;"></div>
+        <div id="sistemas-grid" class="grid-sistemas" style="display:none;"></div>
+        <div id="grid-sistemas" class="grid-sistemas" style="display:none;"></div>
+        <div id="produtos" class="grid-sistemas" style="display:none;"></div>
     </main>
 
-    <a href="https://wa.me" target="_blank" class="whatsapp-float">
+    <a href="https://wa.me." target="_blank" class="whatsapp-float">
         💬 Dúvidas? Fale comigo
     </a>
 
     <footer>
-        <p>© 2026 ELOA'S SOLUTIONS — Todos os direitos reservados.</p>
+        <p>© 2026 ELOA'S SOLUTIONS — Softwares & Sistemas de Gestão. Todos os direitos reservados.</p>
     </footer>
 
     <script src="js/script.js"></script>
-    <script src="js/contador.js"></script>
     <script>
-        function filtrar(categoria, botao) {
+        window.addEventListener('DOMContentLoaded', () => {
+            ['vitrine-sistemas', 'lista-sistemas', 'sistemas-grid', 'grid-sistemas', 'produtos'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el && el.innerHTML.trim() !== '') {
+                    el.style.display = 'grid';
+                    document.getElementById('vitrine').style.display = 'none';
+                }
+            });
+        });
+
+        function filtrarSistemas(categoria, botao) {
             document.querySelectorAll('.btn-filtro').forEach(b => b.classList.remove('ativo'));
             botao.classList.add('ativo');
-            const cards = document.querySelectorAll('.card');
+            const cards = document.querySelectorAll('.grid-sistemas > div');
             cards.forEach(card => {
-                if (categoria === 'todos' || card.innerText.includes(categoria)) {
+                if (categoria === 'todos' || card.innerText.toLowerCase().includes(categoria.toLowerCase())) {
                     card.style.display = 'flex';
                 } else {
                     card.style.display = 'none';
@@ -101,6 +112,5 @@
             });
         }
     </script>
-
 </body>
 </html>
