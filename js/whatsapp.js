@@ -1,27 +1,19 @@
-// Módulo exclusivo de atendimento WhatsApp Business - Eloa's Solutions
-(function () {
-    const MEU_WHATSAPP = "5547997788107";
-
-    function corrigirTodosOsBotoesWhatsApp() {
-        const links = document.querySelectorAll('a.btn-whatsapp, a#whats-flutuante, a[href*="whatsapp"], a[href*="https://wa.me/5547999077145/5547999077145"]');
-
-        links.forEach(function (link) {
-            const card = link.closest(".sistema-card");
-            let mensagem = "Olá! Vi a vitrine da Eloa's Solutions e gostaria de atendimento.";
-
-            if (card) {
-                const titulo = card.querySelector("h2") ? card.querySelector("h2").innerText.trim() : "";
-                const preco = card.querySelector(".preco") ? card.querySelector(".preco").innerText.trim() : "";
-                if (titulo) {
-                    mensagem = "Olá! Tenho interesse no sistema " + titulo + " (" + preco + ") da Eloa's Solutions.";
+document.addEventListener("DOMContentLoaded", function () {
+    function corrigirLinksWhatsApp() {
+        document.querySelectorAll('a[href*="wa.me"], a[href*="whatsapp.com"], .btn-whatsapp, .whatsapp-float').forEach(function (link) {
+            let mensagem = "Olá! Tenho interesse nos sistemas da Eloa's Solutions.";
+            try {
+                const urlObj = new URL(link.href);
+                const textoAtual = urlObj.searchParams.get("text");
+                if (textoAtual) {
+                    mensagem = textoAtual;
                 }
-            }
-
-            link.href = "https://whatsapp.com" + MEU_WHATSAPP + "&text=" + encodeURIComponent(mensagem);
+            } catch (e) {}
+            link.href = "https://wa.me/5547999077145?text=" + encodeURIComponent(mensagem);
             link.target = "_blank";
+            link.rel = "noopener noreferrer";
         });
     }
-
-    window.addEventListener("load", corrigirTodosOsBotoesWhatsApp);
-    setInterval(corrigirTodosOsBotoesWhatsApp, 800);
-})();
+    corrigirLinksWhatsApp();
+    setTimeout(corrigirLinksWhatsApp, 1000);
+});
