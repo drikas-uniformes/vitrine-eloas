@@ -4,6 +4,15 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Musical & Áudio Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Vendas",
+        descricao: "Sistema completo em Dark Blue para Lojas de Instrumentos Musicais, Áudio Profissional, Som para Igrejas e Oficina de Luteria. PDV com Leitor de Código de Barras (Bip) e Estoque Anexo com Baixa Automática; Catálogo Musical (Violões, Guitarras, Som Pro, Cordas por Calibre, Palhetas e Nº de Série); Gerador EAN-13; Orçamento Executivo PDF A4 com QR Code PIX e Envio Direto WhatsApp; Oficina de Luteria (OS); Balanço Executivo de Caixa Auditado; Cupom Térmico 80mm e 58mm; Login Individual por Funcionário; Licença Vitalícia sem Mensalidades. Sem mensalidade, 100% offline, backup seguro e suporte na instalacao.",
+        preco: "R$ 250,00 (Licenca Unica)",
+        video: "videos/video_eloas_musical_cliente_20261227_104055.mp4"
+    },
+
+{
         nome: "empreiteiro e ramo de atividades",
         categoria: "comercio",
         categoriaNome: "Comércio & Vendas",
