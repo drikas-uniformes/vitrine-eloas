@@ -3,6 +3,14 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+{
+        nome: "Cuidador Mobille Pro - Gestão de Pacientes e Plantões",
+        categoria: "saude",
+        categoriaNome: "Saúde, Estética & Clínicas",
+        descricao: "Sistema completo em Dark Blue para Cuidadores de Idosos, Home Care, Técnicos de Enfermagem e Clínicas. Prontuário completo do paciente, prescrição de medicamentos com horários e envio direto no WhatsApp, registro de sinais vitais (PA, temperatura, saturação, glicemia), evolução clínica por turno de plantão, relatórios em PDF e backup seguro. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/video_cuidador_mobille.mp4"
+    },
     {
         nome: "Eloas Depositos",
         categoria: "comercio",
