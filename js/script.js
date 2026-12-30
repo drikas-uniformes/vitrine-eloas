@@ -172,12 +172,12 @@ const sistemas = [
         video: "videos/Apresentacao_Eloas_Agro.mp4"
     },
     {
-        nome: "Eloas Cosmeticos Hdtemp Mpy Wvf Snd",
+        nome: "Eloas Cosmeticos",
         categoria: "servicos",
         categoriaNome: "Prestação de Serviços & OS",
-        descricao: "Sistema completo em Dark Blue para Eloas Cosmeticos Hdtemp Mpy Wvf Snd. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        descricao: "Sistema completo em Dark Blue para Eloas Cosmeticos. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
         preco: "R$ 250,00 (Licença Única)",
-        video: "videos/Apresentacao_Eloas_Cosmeticos_HDTEMP_MPY_wvf_snd.mp4"
+        video: "videos/Apresentacao_Eloas_Cosmeticos_HDTEMP_MPY_wvf_.mp4"
     },
     {
         nome: "Eloas Depositos",
