@@ -1,5 +1,13 @@
 [
   {
+    "nome": "Eloa's Síndico & Condomínio Pro",
+    "categoria": "comercio",
+    "categoriaNome": "Comércio & Gestão Empresarial",
+    "descricao": "Sistema completo em Dark Blue para Condomínios Residenciais e Comerciais, Associações de Moradores e Síndicos Profissionais. Sem mensalidade (Licença Vitalícia), cadastro completo de unidades, proprietários, inquilinos, veículos e pets, controle de hóspedes de temporada e portaria, balanço de caixa e pagamentos com recibo térmico 58/80mm e QR Code PIX, livro oficial de atas de reunião em PDF A4, gestão de manutenção, fossa, pintura, insumos e contratos terceirizados, gerador de avisos impressos para mural e relatório executivo de custos aos moradores. Sem mensalidade!",
+    "preco": "R$ 250,00 (Licença Única)",
+    "video": "videos/Apresentacao_Eloas_Condominio_Pro.mp4"
+  },
+  {
     "nome": "Cuidador Mobille Pro - Gestão de Pacientes e Plantões",
     "categoria": "saude",
     "categoriaNome": "Saúde, Estética & Clínicas",
