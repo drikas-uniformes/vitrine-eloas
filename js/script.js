@@ -3,6 +3,326 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
+    {
+        nome: "Eloa's Assistencia Games Whatsapp Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloa's Assistencia Games Whatsapp Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Assistencia_Games_WhatsApp.mp4"
+    },
+    {
+        nome: "Eloasfood Pro",
+        categoria: "alimentacao",
+        categoriaNome: "Alimentação, Água & Delivery",
+        descricao: "Sistema completo em Dark Blue para Eloasfood Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_EloasFood_Pro.mp4"
+    },
+    {
+        nome: "Eloasimobpro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloasimobpro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_EloasImobPro.mp4"
+    },
+    {
+        nome: "Eloas Agro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Agro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_Agro.mp4"
+    },
+    {
+        nome: "Eloas Cosmeticos Hdtemp Mpy Wvf Snd",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloas Cosmeticos Hdtemp Mpy Wvf Snd. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_Cosmeticos_HDTEMP_MPY_wvf_snd.mp4"
+    },
+    {
+        nome: "Eloas Depositos",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloas Depositos. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_Depositos_Vitrine.mp4"
+    },
+    {
+        nome: "Eloas Empreiteiro Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloas Empreiteiro Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_Empreiteiro_Pro_20261226_185422.mp4"
+    },
+    {
+        nome: "Eloas Games",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Games. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_Games_20261226_164312.mp4"
+    },
+    {
+        nome: "Eloas Games Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Games Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_Games_Pro_20261226_172645.mp4"
+    },
+    {
+        nome: "Eloas Gesso Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloas Gesso Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_Gesso_Pro.mp4"
+    },
+    {
+        nome: "Eloas Linhabranca",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloas Linhabranca. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_LinhaBranca_Vitrine.mp4"
+    },
+    {
+        nome: "Eloas Tecpro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloas Tecpro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_TecPro.mp4"
+    },
+    {
+        nome: "Gestao Igreja Eloas Whatsapp",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Gestao Igreja Eloas Whatsapp. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Gestao_Igreja_Eloas_WhatsApp.mp4"
+    },
+    {
+        nome: "Eloa's Sistema Atelie Faccao Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloa's Sistema Atelie Faccao Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Sistema_Atelie_Faccao.mp4"
+    },
+    {
+        nome: "Sistema Eletrico Eloas",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Sistema Eletrico Eloas. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Sistema_Eletrico_Eloas.mp4"
+    },
+    {
+        nome: "Sistema Eletrico Eloas",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Sistema Eletrico Eloas. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Sistema_Eletrico_Eloas_Completo.mp4"
+    },
+    {
+        nome: "Eloas Almoxarifado Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Almoxarifado Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Demo_Eloas_Almoxarifado_Pro.mp4"
+    },
+    {
+        nome: "Eloas Games",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Games. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Demo_Eloas_Games_20261226_163627.mp4"
+    },
+    {
+        nome: "Eloas Marmitaria Pro",
+        categoria: "alimentacao",
+        categoriaNome: "Alimentação, Água & Delivery",
+        descricao: "Sistema completo em Dark Blue para Eloas Marmitaria Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Demo_Eloas_Marmitaria_Pro.mp4"
+    },
+    {
+        nome: "Eloas Estetica Pro",
+        categoria: "saude",
+        categoriaNome: "Saúde, Estética & Clínicas",
+        descricao: "Sistema completo em Dark Blue para Eloas Estetica Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Demonstracao_Eloas_Estetica_Pro.mp4"
+    },
+    {
+        nome: "Eloa's OS Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloa's OS Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/OS.mp4.mp4"
+    },
+    {
+        nome: "Eloa's Sistema Eletrico Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloa's Sistema Eletrico Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Sistema_Eletrico.mp4.mp4"
+    },
+    {
+        nome: "Apresentacao Eloasodontopro",
+        categoria: "saude",
+        categoriaNome: "Saúde, Estética & Clínicas",
+        descricao: "Sistema completo em Dark Blue para Apresentacao Eloasodontopro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Apresentacao_EloasOdontoPro.mp4"
+    },
+    {
+        nome: "Eloas",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Comercial_Com_Audio_Eloas_20261222_135708.mp4"
+    },
+    {
+        nome: "Eloa's Cosmeticos Com Leitor Codigo Barras Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloa's Cosmeticos Com Leitor Codigo Barras Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Cosmeticos_Com_Leitor_Codigo_Barras.mp4"
+    },
+    {
+        nome: "Cosmeticos Eloas Completo",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Cosmeticos Eloas Completo. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Cosmeticos_Eloas_Completo_HD.mp4"
+    },
+    {
+        nome: "Eloas Academia",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Academia. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Demonstracao_Eloas_Academia.mp4"
+    },
+    {
+        nome: "Eloas Care Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Care Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Demonstracao_Eloas_Care_Pro.mp4"
+    },
+    {
+        nome: "Eloas Musical Cliente",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Musical Cliente. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Eloas_Musical_Cliente_20261227_104055.mp4"
+    },
+    {
+        nome: "Eloa's Cuidador Pro",
+        categoria: "saude",
+        categoriaNome: "Saúde, Estética & Clínicas",
+        descricao: "Sistema completo em Dark Blue para Eloa's Cuidador Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_cuidador.mp4"
+    },
+    {
+        nome: "Eloa's App Celular Vidracaria Pro Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloa's App Celular Vidracaria Pro Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_app_celular_vidracaria_pro.mp4"
+    },
+    {
+        nome: "Eloas Cosmeticos",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloas Cosmeticos. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloas_cosmeticos_hd.mp4"
+    },
+    {
+        nome: "Eloas Lavacao",
+        categoria: "automotivo",
+        categoriaNome: "Estética Automotiva & Lavação",
+        descricao: "Sistema completo em Dark Blue para Eloas Lavacao. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloas_lavacao.mp4"
+    },
+    {
+        nome: "Eloas Vidracaria Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloas Vidracaria Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloas_vidracaria_pro.mp4"
+    },
+    {
+        nome: "Eloa's Assistencia Games Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloa's Assistencia Games Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/assistencia-games.mp4.mp4"
+    },
+    {
+        nome: "Eloa's Celular Mapeado Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloa's Celular Mapeado Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/celular_mapeado.mp4"
+    },
+    {
+        nome: "Eloas OS Game 3",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloas OS Game 3. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/eloas_os_game_3.mp4"
+    },
+    {
+        nome: "Eloa's Gestao Eclesiastica Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloa's Gestao Eclesiastica Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/gestao-eclesiastica.mp4.mp4"
+    },
+    {
+        nome: "Eloa's Material De Construcao Pro",
+        categoria: "servicos",
+        categoriaNome: "Prestação de Serviços & OS",
+        descricao: "Sistema completo em Dark Blue para Eloa's Material De Construcao Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/material_de_construcao.mp4"
+    },
+    {
+        nome: "Eloa's Otica Relojoaria Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloa's Otica Relojoaria Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/video_otica_relojoaria.mp4"
+    },
         {
     nome: "Eloa's Lavação & Estética Pro 1.0 - Gestão para Lava-Rápido",
     categoria: "automotivo",
