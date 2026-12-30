@@ -4,6 +4,142 @@ let modoAdminAtivo = false;
 
 const sistemas = [
     {
+        nome: "Eloas Depositos",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Depositos. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloas_depositos_vitrine.mp4"
+    },
+    {
+        nome: "Eloas Empreiteiro Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Empreiteiro Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloas_empreiteiro_pro_20261226_185422.mp4"
+    },
+    {
+        nome: "Eloas Games Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Games Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloas_games_pro_20261226_172645.mp4"
+    },
+    {
+        nome: "Eloas Gesso Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Gesso Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloas_gesso_pro.mp4"
+    },
+    {
+        nome: "Eloas Linhabranca",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Linhabranca. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloas_linhabranca_vitrine.mp4"
+    },
+    {
+        nome: "Eloas Tecpro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Tecpro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloas_tecpro.mp4"
+    },
+    {
+        nome: "Eloasfood Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloasfood Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_eloasfood_pro.mp4"
+    },
+    {
+        nome: "Eloa's Sistema Atelie Faccao Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloa's Sistema Atelie Faccao Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/apresentacao_sistema_atelie_faccao.mp4"
+    },
+    {
+        nome: "Eloas Almoxarifado Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Almoxarifado Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/demo_eloas_almoxarifado_pro.mp4"
+    },
+    {
+        nome: "Eloas Marmitaria Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Marmitaria Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/demo_eloas_marmitaria_pro.mp4"
+    },
+    {
+        nome: "Eloas Componentes",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Componentes. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/demonstracao_eloas_componentes.mp4"
+    },
+    {
+        nome: "Eloa's Sistema Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloa's Sistema Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/demonstracao_sistema.mp4"
+    },
+    {
+        nome: "Apresentacao Eloasodontopro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Apresentacao Eloasodontopro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/video_apresentacao_eloasodontopro.mp4"
+    },
+    {
+        nome: "Eloas",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/video_comercial_com_audio_eloas_20261222_135708.mp4"
+    },
+    {
+        nome: "Eloas Care Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Care Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/video_demonstracao_eloas_care_pro.mp4"
+    },
+    {
+        nome: "Eloa's Francisca Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloa's Francisca Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/video_demonstracao_francisca.mp4"
+    },
+    {
+        nome: "Eloas Musical Cliente",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas Musical Cliente. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/video_eloas_musical_cliente_20261227_104055.mp4"
+    },
+    {
         nome: "Eloa's Assistencia Games Whatsapp Pro",
         categoria: "servicos",
         categoriaNome: "Prestação de Serviços & OS",
