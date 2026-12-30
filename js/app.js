@@ -1,18 +1,8 @@
-const numeroWhatsApp = "5547997788107";
+﻿const numeroWhatsApp = "5547997788107";
 const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
- 
 const sistemas = [
-      {
-    nome: "Loja Cosmético 2.4 — Gestão & PDV Completo",
-    categoria: "comercio",
-    categoriaNome: "Comércio",
-    descricao: "Sistema completo para Perfumaria e Loja de Cosméticos em Dark Blue: PDV rápido com leitor de código de barras, controle de volume (ML/g) e margem de lucro, crediário parcelado, QR Code PIX na tela, Cupom Térmico 80mm, recibo WhatsApp e Relatório Mensal A4 em PDF.",
-    preco: "R$ 220,00 (Licença Única)",
-    video: "videos/Video_Apresentacao_Eloas_Completo_HD.mp4"
-  },
-
     {
         nome: "Sistema de Gestão & PDV - Loja de Roupas",
         categoria: "comercio",
@@ -43,7 +33,7 @@ const sistemas = [
         categoriaNome: "Ordem de Serviço",
         descricao: "Sistema ágil para emissão e controle de Ordens de Serviço, cadastro de clientes, orçamentos e histórico de atendimentos.",
         preco: "R$ 220,00 (Licença Única)",
-        video: "videos/OS.mp4"
+        video: "videos/os.mp4"
     },
     {
         nome: "AgendaPro - Salão & Barbearia",
@@ -51,7 +41,7 @@ const sistemas = [
         categoriaNome: "Agendamentos",
         descricao: "Sistema completo para salões de beleza e barbearias. Agendamento de horários, controle de profissionais, comissões e caixa diário.",
         preco: "R$ 220,00 (Licença Única)",
-        video: "videos/Salao_Barbearia.mp4"
+        video: "videos/salao_barbearia.mp4"
     },
     {
         nome: "Sistema Elétrico & Serviços Técnicos",
@@ -59,7 +49,7 @@ const sistemas = [
         categoriaNome: "Ordem de Serviço",
         descricao: "Gestão completa para eletricistas e empresas de manutenção elétrica: orçamentos, materiais, clientes e ordens de serviço.",
         preco: "R$ 220,00 (Licença Única)",
-        video: "videos/Sistema_Eletrico.mp4"
+        video: "videos/sistema_eletrico.mp4"
     },
     {
         nome: "Pro Pintura - Gestão & Orçamentos",
@@ -67,7 +57,7 @@ const sistemas = [
         categoriaNome: "Serviços & Comércio",
         descricao: "Sistema especializado para pintores e empresas de pintura: cálculo de metragem, orçamento de materiais, cronograma e recibos.",
         preco: "R$ 220,00 (Licença Única)",
-        video: "videos/Apresentacao_Pro_Pintura.mp4"
+        video: "videos/apresentacao_pro_pintura.mp4"
     }
 ];
 
@@ -91,7 +81,7 @@ function renderizarVitrine(lista) {
         if (modoAdminAtivo) {
             botoesAdmin = '<div style="display:flex; gap:8px; margin-top:12px; border-top:1px solid #334155; padding-top:10px;"><button onclick="editarSistema(' + i + ')" style="flex:1; background:#f59e0b; color:#000; border:none; padding:10px; border-radius:6px; font-weight:bold; cursor:pointer;">✏️ Editar Preço</button><button onclick="removerSistema(' + i + ')" class="btn-excluir" style="flex:1; margin-top:0; padding:10px;">🗑️ Excluir</button></div>';
         }
-        vitrine.innerHTML += '<div class="sistema-card"><div class="video-container"><video controls preload="metadata" playsinline><source src="' + item.video + '" type="video/mp4"></video></div><div class="sistema-info"><span class="tag-categoria">' + item.categoriaNome + '</span><h2>' + item.nome + '</h2><p>' + item.descricao + '</p><span class="preco">' + item.preco + '</span><a href="' + linkWhats + '" target="_blank" class="btn-whatsapp">Tratar direto comigo no WhatsApp</a>' + botoesAdmin + '</div></div>';
+        vitrine.innerHTML += '<div class="sistema-card"><div class="video-container"><video controls preload="metadata" playsinline preload="none" playsinline preload="none" playsinline preload="none" playsinline preload="none" playsinline preload="none" playsinline preload="none" playsinline><source src="' + item.video + '" type="video/mp4"></video></div><div class="sistema-info"><span class="tag-categoria">' + item.categoriaNome + '</span><h2>' + item.nome + '</h2><p>' + item.descricao + '</p><span class="preco">' + item.preco + '</span><a href="' + linkWhats + '" target="_blank" class="btn-whatsapp">Tratar direto comigo no WhatsApp</a>' + botoesAdmin + '</div></div>';
     }
 }
 
@@ -136,3 +126,4 @@ function removerSistema(index) {
 }
 
 renderizarVitrine(sistemas);
+
