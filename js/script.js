@@ -7,6 +7,22 @@ let modoAdminAtivo = false;
 
 
 const sistemas = [
+{
+        nome: "Eloa's AutoEscola & Despachante Pro 2026 — Gestão CFC & Documentação Veicular",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Autoescolas (CFC), Instrutores de Trânsito e Despachantes Documentalistas. Adaptado à Lei 2026 (CNH sem aula teórica obrigatória), carteira de créditos de aulas práticas, agenda anti-conflito por instrutor e veículo, controle de frota e KM, OS de despachante (transferência, licenciamento, ATPV-e, multas) separando taxas DETRAN de honorários, recibo térmico 58/80mm com QR Code PIX e contratos/procurações em PDF A4. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Apresentacao_Eloas_AutoEscola_COMPLETO.mp4"
+    },
+{
+        nome: "Eloa's AutoEscola & Despachante Pro (2026)",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Autoescolas, Centros de Formação de Condutores (CFC) e Despachantes Documentalistas. Atualizado Lei 2026 (CONTRAN 1.020/2025 - sem aula teórica obrigatória e suporte ao App CNH Brasil), Funil de Leads com WhatsApp, Carteira de Créditos de Aulas, Agenda Anti-Conflito (trava saldo, inadimplência, instrutor e veículo), Controle de Frota por KM, OS Veicular completa separando Taxas DETRAN de Honorários, Quadro de Funcionários com ViaCEP, Impressora Térmica 58/80mm com QR Code PIX e Contratos/Procurações/Relatórios em PDF A4. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Apresentacao_Eloas_AutoEscola_2026.mp4"
+    },
     {
         nome: "Eloa's Síndico & Condomínio Pro",
         categoria: "comercio",
