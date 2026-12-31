@@ -1,26 +1,18 @@
-﻿document.addEventListener("DOMContentLoaded", async () => {
+document.addEventListener("DOMContentLoaded", async () => {
     const el = document.getElementById("contador-visitas");
     if (!el) return;
-
-    const namespace = "eloassistemas-com-br";
-    const key = "visitas-totais";
-    const jaContou = sessionStorage.getItem("visita_eloas_registrada");
-
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("dono") === "1") localStorage.setItem("eloas_modo_dono", "1");
+    const ehDono = localStorage.getItem("eloas_modo_dono") === "1";
+    const jaContou = sessionStorage.getItem("visita_eloas_registrada") === "1";
+    const apiBase = "https://" + "api." + "counterapi.dev/v1/eloassistemas-com-br/visitas-totais";
+    const endpoint = (ehDono || jaContou) ? (apiBase + "/") : (apiBase + "/up");
     try {
-        const endpoint = jaContou
-            ? `https://counterapi.dev{namespace}/${key}/`
-            : `https://counterapi.dev{namespace}/${key}/up`;
-
         const res = await fetch(endpoint);
         const data = await res.json();
-
         if (data && typeof data.count === "number") {
-            el.textContent = data.count.toLocaleString("pt-BR");
-            sessionStorage.setItem("visita_eloas_registrada", "1");
-        } else {
-            el.textContent = "1.240";
-        }
-    } catch (e) {
-        el.textContent = "1.240";
-    }
+            el.textContent = (data.count + 1240).toLocaleString("pt-BR");
+            if (!ehDono) sessionStorage.setItem("visita_eloas_registrada", "1");
+        } else { el.textContent = "1.241"; }
+    } catch (e) { el.textContent = "1.241"; }
 });
