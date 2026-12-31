@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -28,13 +28,6 @@
         </p>
     </header>
 
-    <section id="painel-admin" class="admin-box oculto">
-        <div class="admin-topo">
-            <h2>⚙️ Gerenciar Vitrine</h2>
-            <button onclick="fecharAdmin()" class="btn-fechar">Fechar Painel</button>
-        </div>
-    </section>
-
     <nav class="filtros">
         <button class="btn-filtro ativo" onclick="filtrar('todos', this)">Todos os Sistemas</button>
         <button class="btn-filtro" onclick="filtrar('os', this)">Ordem de Serviço</button>
@@ -53,7 +46,6 @@
     <footer>
         <p><strong>ELOA'S SOLUTIONS</strong> — Desenvolvimento de Softwares e Sistemas para Computador</p>
         <p class="footer-detalhe">Envio imediato • Suporte na instalação • Atendimento direto via WhatsApp Business: (47) 99778-8107</p>
-        <button onclick="abrirAdmin()" class="btn-admin-link">⚙️ Gerenciar Vitrine</button>
     </footer>
     <button onclick="chamarZap('Olá! Vi a vitrine da Eloa\'s Solutions e gostaria de falar com você.')" class="whats-flutuante" style="border: none; cursor: pointer;">
         💬 Dúvidas? Fale comigo
@@ -79,5 +71,10 @@
     </script>
     <script src="js/script.js?v=600"></script>
     <script src="js/contador.js?v=600"></script>
+<div style="text-align:center; padding: 14px; color: #94a3b8; font-size: 14px; border-top: 1px solid #1e293b; margin-top: 30px;">
+  👁️ Visitas no site: <strong id="contador-visitas" style="color: #38bdf8;">carregando...</strong>
+</div>
+<script src="js/contador.js?v=700"></script>
 </body>
 </html>
+
