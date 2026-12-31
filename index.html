@@ -15,16 +15,53 @@
     <meta property="og:type" content="website">
 
     <link rel="stylesheet" href="css/style.css?v=600">
+<style>
+@keyframes gradienteEloas { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+@keyframes pulsoVerde { 0%,100%{transform:scale(1);opacity:1} 50%{transform:scale(1.35);opacity:0.55} }
+@keyframes flutuarSuave { 0%,100%{transform:translateY(0px)} 50%{transform:translateY(-5px)} }
+header.cabecalho-eloas {
+    background: linear-gradient(120deg, #070d1f, #0f1f42, #09152e, #122854);
+    background-size: 300% 300%;
+    animation: gradienteEloas 10s ease infinite;
+    border-bottom: 2px solid #0ea5e9;
+    box-shadow: 0 8px 28px rgba(2, 132, 199, 0.22);
+    padding: 28px 16px 24px 16px;
+    text-align: center;
+}
+.selo-online-eloas {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.45);
+    color: #7dd3fc; padding: 5px 14px; border-radius: 999px;
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.6px; margin-bottom: 10px;
+}
+.ponto-pulso { width: 9px; height: 9px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 10px #22c55e; animation: pulsoVerde 1.8s infinite; }
+.titulo-eloas-animado {
+    font-size: 2.2rem; font-weight: 900; letter-spacing: 1.5px;
+    background: linear-gradient(90deg, #38bdf8, #ffffff, #38bdf8); background-size: 200% auto;
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    animation: gradienteEloas 6s linear infinite; margin: 4px 0 8px 0;
+}
+.card-flutuante-esq {
+    position: fixed; left: 18px; bottom: 18px; width: 245px;
+    background: linear-gradient(145deg, rgba(15, 23, 42, 0.96), rgba(28, 37, 65, 0.96));
+    border: 1px solid rgba(56, 189, 248, 0.45); border-left: 4px solid #f59e0b;
+    border-radius: 12px; padding: 13px 14px; color: #f8fafc;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45); z-index: 999;
+    animation: flutuarSuave 4s ease-in-out infinite; font-family: sans-serif;
+}
+.card-flutuante-esq h4 { margin: 0 0 5px 0; font-size: 0.9rem; color: #fbbf24; }
+.card-flutuante-esq p { margin: 0 0 9px 0; font-size: 0.78rem; line-height: 1.35; color: #cbd5e1; }
+.card-flutuante-esq button { width: 100%; background: linear-gradient(90deg, #0284c7, #0ea5e9); color: #fff; border: none; border-radius: 7px; padding: 7px 10px; font-size: 0.78rem; font-weight: bold; cursor: pointer; }
+@media (max-width: 1180px) { .card-flutuante-esq { display: none; } }
+</style>
 </head>
 <body>
-    <header>
-        <h1>ELOA'S SOLUTIONS</h1>
-        <p>Softwares, Sistemas de Gestão &amp; Ordem de Serviço para PC — Sem Mensalidade</p>
-        <p style="margin-top: 8px; font-size: 1.05rem; font-weight: bold; color: #38bdf8;">
-            📱 WhatsApp Business:
-            <span onclick="chamarZap('Olá! Vi a vitrine da Eloa\'s Solutions e gostaria de falar com você.')" style="color: #22c55e; cursor: pointer; text-decoration: underline;">
-                (47) 99778-8107
-            </span>
+    <header class="cabecalho-eloas">
+        <div class="selo-online-eloas"><span class="ponto-pulso"></span>72 SISTEMAS PRONTOS ? ENTREGA IMEDIATA</div>
+        <h1 class="titulo-eloas-animado">ELOA'S SOLUTIONS</h1>
+        <p style="color:#e2e8f0; font-size:1.02rem;">Softwares, Sistemas de Gest?o &amp; Ordem de Servi?o para PC ? <strong style="color:#fbbf24;">Sem Mensalidade</strong></p>
+        <p style="margin-top: 10px; font-size: 1.05rem; font-weight: bold; color: #38bdf8;">
+            ?? WhatsApp Business: <span onclick="chamarZap('Ol?! Vi a vitrine da Eloa\'s Solutions e gostaria de falar com voc?.')" style="color: #22c55e; cursor: pointer; text-decoration: underline;">(47) 99778-8107</span>
         </p>
     </header>
 
@@ -75,6 +112,11 @@
   👁️ Visitas no site: <strong id="contador-visitas" style="color: #38bdf8;">carregando...</strong>
 </div>
 <script src="js/contador.js?v=700"></script>
+<aside class="card-flutuante-esq">
+    <h4>? Licen?a Vital?cia</h4>
+    <p>Compre uma ?nica vez, sem mensalidades. Instala??o assistida e suporte direto pelo WhatsApp.</p>
+    <button onclick="chamarZap('Ol?! Quero saber mais sobre os sistemas com licen?a vital?cia.')">Falar com Especialista</button>
+</aside>
 </body>
 </html>
 
