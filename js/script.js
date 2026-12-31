@@ -3,7 +3,7 @@ const senhaAdmin = "207798";
 let modoAdminAtivo = false;
 
 const sistemas = [
-    {
+{
         nome: "Eloa's Síndico & Condomínio Pro",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
@@ -11,7 +11,7 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Apresentacao_Eloas_Condominio_Pro.mp4"
     },
-    {
+{
         nome: "Cuidador Mobille Pro - Gestão de Pacientes e Plantões",
         categoria: "saude",
         categoriaNome: "Saúde, Estética & Clínicas",
@@ -332,6 +332,14 @@ const sistemas = [
         video: "videos/Video_Apresentacao_EloasOdontoPro.mp4"
     },
     {
+        nome: "Eloas",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloas. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Comercial_Com_Audio_Eloas_20261222_135708.mp4"
+    },
+    {
         nome: "Eloa's Cosmeticos Com Leitor Codigo Barras Pro",
         categoria: "servicos",
         categoriaNome: "Prestação de Serviços & OS",
@@ -451,31 +459,35 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/video_otica_relojoaria.mp4"
     },
-    {
-        nome: "Eloa's Lavação & Estética Pro 1.0 - Gestão para Lava-Rápido",
-        categoria: "automotivo",
-        categoriaNome: "Estética Automotiva & Lavação",
-        descricao: "Sistema completo em Dark Blue para Lavação e Estética Automotiva. Ordem de Lavagem com checklist de vistoria, controle de prisma/box, cadastro de clientes PF/PJ e veículos, cupom térmico 80mm com QR Code PIX e fluxo de caixa com balanço em PDF.",
-        preco: "R$ 220,00 (Licença Única)",
-        video: "videos/video_interativo_lavacao.mp4"
-    },
-    {
-        nome: "Eloa's DiskGás & Água Pro 1.0 - Distribuidora de Água, Gás & Bebidas",
-        categoria: "comercio",
-        categoriaNome: "Distribuidora de Água, Gás & Bebidas",
-        descricao: "Sistema completo em Dark Blue para Distribuidoras de Água, Gás e Bebidas. PDV rápido com busca por telefone, controle de comodato (galões, botijões e cascos), estoque cheio/vazio, QR Code PIX na tela, cupom térmico 58mm/80mm, gestão de entregadores, fluxo de caixa e relatórios executivos em PDF. Sem mensalidade!",
-        preco: "R$ 250,00 (Licença Única)",
-        video: "videos/video_interativo_diskgas.mp4"
-    },
-    {
+        {
+    nome: "Eloa's Lavação & Estética Pro 1.0 - Gestão para Lava-Rápido",
+    categoria: "automotivo",
+    categoriaNome: "Estética Automotiva & Lavação",
+    descricao: "Sistema completo em Dark Blue para Lavação e Estética Automotiva. Ordem de Lavagem com checklist de vistoria, controle de prisma/box, cadastro de clientes PF/PJ e veículos, cupom térmico 80mm com QR Code PIX e fluxo de caixa com balanço em PDF.",
+    preco: "R$ 220,00 (Licença Única)",
+    video: "videos/video_interativo_lavacao.mp4"
+        },
+
+      {
+nome: "Eloa's DiskGás & Água Pro 1.0 - Distribuidora de Água, Gás & Bebidas",
+categoria: "comercio",
+categoriaNome: "Distribuidora de Água, Gás & Bebidas",
+descricao: "Sistema completo em Dark Blue para Distribuidoras de Água, Gás e Bebidas. PDV rápido com busca por telefone, controle de comodato (galões, botijões e cascos), estoque cheio/vazio, QR Code PIX na tela, cupom térmico 58mm/80mm, gestão de entregadores, fluxo de caixa e relatórios executivos em PDF. Sem mensalidade!",
+preco: "R$ 250,00 (Licença Única)",
+video: "videos/video_interativo_diskgas.mp4"
+},
+
+      {
         nome: "Eloa's LocaGestor Pro 1.0 - Locadora de Equipamentos & Ferramentas",
         categoria: "comercio",
         categoriaNome: "Locadora de Equipamentos & Ferramentas",
         descricao: "Sistema completo em Dark Blue para Locadoras de Equipamentos, Ferramentas Elétricas, Andaimes e Máquinas. Leitor e gerador automático de código de barras com etiqueta térmica, Cupom 80mm, Contrato PDF A4 com QR Code PIX, controle de diárias e alertas de atraso.",
         preco: "R$ 250,00 (Licença Única)",
-        video: "videos/apresentacao_eloas_locagestor_pro_final.mp4"
+        video: "videos/apresentacao_eloas_locagestor_pro_final.mp4",
+
     },
-    {
+
+              {
         nome: "Eloa's AutoGestor Pro 1.0 — Oficina Mecânica, Auto Elétrica & Estética",
         categoria: "automotivo",
         categoriaNome: "Oficina Mecânica & Auto Center",
@@ -483,7 +495,8 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/video_demo_sincronizado.mp4"
     },
-    {
+
+          {
         nome: "PetPro Gestão 1.0 — Pet Shop & Banho e Tosa",
         categoria: "pet",
         categoriaNome: "Pet Shop & Banho e Tosa",
@@ -491,7 +504,8 @@ const sistemas = [
         preco: "R$ 220,00 (Licença Única)",
         video: "videos/apresentacao_completa_petpro_v1.mp4"
     },
-    {
+
+      {
         nome: "Eloa's OS Celulares 3.0 — Assistência Técnica Smartphones & Loja Mobile",
         categoria: "os",
         categoriaNome: "Ordem de Serviço",
@@ -499,7 +513,8 @@ const sistemas = [
         preco: "R$ 220,00 (Licença Única)",
         video: "videos/video_demo_eloas_oscelulares.mp4"
     },
-    {
+
+              {
         nome: "Eloa's Soluções TI 2.1 — Assistência Técnica PC & Notebooks",
         categoria: "os",
         categoriaNome: "Ordem de Serviço",
@@ -507,7 +522,8 @@ const sistemas = [
         preco: "R$ 220,00 (Licença Única)",
         video: "videos/eloas_notebooks_2_1.mp4"
     },
-    {
+
+          {
         nome: "Eloa's OS Pro 3.0 — Assistência Técnica, PDV & Games",
         categoria: "os",
         categoriaNome: "Ordem de Serviço",
@@ -515,14 +531,16 @@ const sistemas = [
         preco: "R$ 220,00 (Licença Única)",
         video: "videos/eloas_os_pro_3.mp4"
     },
-    {
-        nome: "Loja Cosmético 2.4 — Gestão & PDV Completo",
-        categoria: "comercio",
-        categoriaNome: "Comércio",
-        descricao: "Sistema completo para Perfumaria e Loja de Cosméticos em Dark Blue: PDV rápido com leitor de código de barras, controle de volume (ML/g) e margem de lucro, crediário parcelado, QR Code PIX na tela, Cupom Térmico 80mm, recibo WhatsApp e Relatório Mensal A4 em PDF.",
-        preco: "R$ 220,00 (Licença Única)",
-        video: "videos/video_apresentacao_eloas_completo_hd.mp4"
-    },
+
+      {
+    nome: "Loja Cosmético 2.4 — Gestão & PDV Completo",
+    categoria: "comercio",
+    categoriaNome: "Comércio",
+    descricao: "Sistema completo para Perfumaria e Loja de Cosméticos em Dark Blue: PDV rápido com leitor de código de barras, controle de volume (ML/g) e margem de lucro, crediário parcelado, QR Code PIX na tela, Cupom Térmico 80mm, recibo WhatsApp e Relatório Mensal A4 em PDF.",
+    preco: "R$ 220,00 (Licença Única)",
+    video: "videos/video_apresentacao_eloas_completo_hd.mp4"
+  },
+
     {
         nome: "Sistema de Gestão & PDV - Loja de Roupas",
         categoria: "comercio",
@@ -608,38 +626,3 @@ function filtrar(categoria, botaoClicado) {
     if (categoria === "todos") renderizarVitrine(sistemas);
     else renderizarVitrine(sistemas.filter(function(item) { return item.categoria === categoria; }));
 }
-
-function abrirAdmin() {
-    const s = prompt("Área Restrita — Digite sua senha:");
-    if (s === senhaAdmin) {
-        modoAdminAtivo = true;
-        document.getElementById("painel-admin").classList.remove("oculto");
-        window.scrollTo({ top: 0, behavior: "smooth" });
-        renderizarVitrine(sistemas);
-    } else if (s !== null) {
-        alert("Senha incorreta!");
-    }
-}
-
-function fecharAdmin() {
-    modoAdminAtivo = false;
-    document.getElementById("painel-admin").classList.add("oculto");
-    renderizarVitrine(sistemas);
-}
-
-function editarSistema(index) {
-    const novoPreco = prompt("Novo preço para '" + sistemas[index].nome + "':", sistemas[index].preco);
-    if (novoPreco !== null && novoPreco.trim() !== "") {
-        sistemas[index].preco = novoPreco.trim();
-        renderizarVitrine(sistemas);
-    }
-}
-
-function removerSistema(index) {
-    if (confirm("Excluir '" + sistemas[index].nome + "' da vitrine?")) {
-        sistemas.splice(index, 1);
-        renderizarVitrine(sistemas);
-    }
-}
-
-renderizarVitrine(sistemas);
