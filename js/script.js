@@ -7,7 +7,7 @@ let modoAdminAtivo = false;
 
 
 const sistemas = [
-{
+    {
         nome: "Eloas Energia Solar & Projetos Pro",
         categoria: "comercio",
         categoriaNome: "Engenharia, Construção & Serviços ou Comércio & Gestão",
@@ -15,7 +15,7 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Video_Apresentacao_Eloas_Solar_Pro.mp4"
     },
-{
+    {
         nome: "Eloa's AutoEscola & Despachante Pro 2026 — Gestão CFC & Documentação Veicular",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
@@ -23,7 +23,7 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Video_Apresentacao_Eloas_AutoEscola_COMPLETO.mp4"
     },
-{
+    {
         nome: "Eloa's AutoEscola & Despachante Pro (2026)",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
@@ -152,10 +152,10 @@ const sistemas = [
         video: "videos/video_apresentacao_eloasodontopro.mp4"
     },
     {
-        nome: "Eloas",
+        nome: "Eloas tvs e oredewm de serviço",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
-        descricao: "Sistema completo em Dark Blue para Eloas. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        descricao: "Sistema completo em Dark Blue para Eloas. Controle total, relatórios em PDF e cupom térmico com PIX. Título: Eloas Assistência TV & Som Pro Descrição: Sistema completo em Dark Blue para Assistência Técnica de TVs, Som e Eletrônica. Controle total de Ordens de Serviço (O.S.), laudos técnicos, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/video_comercial_com_audio_eloas_20261222_135708.mp4"
     },
