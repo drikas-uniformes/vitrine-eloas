@@ -7,7 +7,15 @@ let modoAdminAtivo = false;
 
 
 const sistemas = [
-    {
+{
+        nome: "Eloas Dedetizadora & Controle de Pragas Pro",
+        categoria: "os",
+        categoriaNome: "Ordem de Serviço",
+        descricao: "Sistema completo em Dark Blue para Dedetizadoras, Controle de Vetores, Pragas Urbanas e Higienização de Reservatórios. Certificado Oficial de Parede em PDF A4 (padrão ANVISA RDC nº 622/2022) com sua logomarca e assinatura digitalizada do Responsável Técnico; Contratos Recorrentes (CIP) com editor livre de cláusulas; Radar Inteligente de Garantias (3, 6 ou 12 meses) com semáforo e aviso no WhatsApp com 1 clique; Controle de Domissanitários e Estoque Fracionado (Princípio Ativo, Registro ANVISA, Lote, Antídoto e Afastamento); Mapeamento de Porta-Iscas & Caixas d'Água; Impressora Térmica 58mm/80mm com QR Code PIX; Busca automática de CEP; 100% Offline sem mensalidade. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Eloas_Dedetizadora_Pro.mp4"
+    },
+{
         nome: "Eloas Energia Solar & Projetos Pro",
         categoria: "comercio",
         categoriaNome: "Engenharia, Construção & Serviços ou Comércio & Gestão",
@@ -15,13 +23,21 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Video_Apresentacao_Eloas_Solar_Pro.mp4"
     },
-    {
+{
         nome: "Eloa's AutoEscola & Despachante Pro 2026 — Gestão CFC & Documentação Veicular",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
         descricao: "Sistema completo em Dark Blue para Autoescolas (CFC), Instrutores de Trânsito e Despachantes Documentalistas. Adaptado à Lei 2026 (CNH sem aula teórica obrigatória), carteira de créditos de aulas práticas, agenda anti-conflito por instrutor e veículo, controle de frota e KM, OS de despachante (transferência, licenciamento, ATPV-e, multas) separando taxas DETRAN de honorários, recibo térmico 58/80mm com QR Code PIX e contratos/procurações em PDF A4. Sem mensalidade!",
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Video_Apresentacao_Eloas_AutoEscola_COMPLETO.mp4"
+    },
+{
+        nome: "Eloa's AutoEscola & Despachante Pro (2026)",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Autoescolas, Centros de Formação de Condutores (CFC) e Despachantes Documentalistas. Atualizado Lei 2026 (CONTRAN 1.020/2025 - sem aula teórica obrigatória e suporte ao App CNH Brasil), Funil de Leads com WhatsApp, Carteira de Créditos de Aulas, Agenda Anti-Conflito (trava saldo, inadimplência, instrutor e veículo), Controle de Frota por KM, OS Veicular completa separando Taxas DETRAN de Honorários, Quadro de Funcionários com ViaCEP, Impressora Térmica 58/80mm com QR Code PIX e Contratos/Procurações/Relatórios em PDF A4. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Apresentacao_Eloas_AutoEscola_2026.mp4"
     },
     {
         nome: "Eloa's Síndico & Condomínio Pro",
@@ -144,10 +160,10 @@ const sistemas = [
         video: "videos/video_apresentacao_eloasodontopro.mp4"
     },
     {
-        nome: "Eloas tvs e oredewm de serviço",
+        nome: "Eloas",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
-        descricao: "Sistema completo em Dark Blue para Eloas. Controle total, relatórios em PDF e cupom térmico com PIX. Título: Eloas Assistência TV & Som Pro Descrição: Sistema completo em Dark Blue para Assistência Técnica de TVs, Som e Eletrônica. Controle total de Ordens de Serviço (O.S.), laudos técnicos, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        descricao: "Sistema completo em Dark Blue para Eloas. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/video_comercial_com_audio_eloas_20261222_135708.mp4"
     },
@@ -262,6 +278,14 @@ const sistemas = [
         descricao: "Sistema completo em Dark Blue para Eloas Tecpro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Apresentacao_Eloas_TecPro.mp4"
+    },
+    {
+        nome: "Gestao Igreja Eloas Whatsapp",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Gestao Igreja Eloas Whatsapp. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Gestao_Igreja_Eloas_WhatsApp.mp4"
     },
     {
         nome: "Eloa's Sistema Atelie Faccao Pro",
