@@ -272,14 +272,6 @@ const sistemas = [
         video: "videos/Apresentacao_Eloas_TecPro.mp4"
     },
     {
-        nome: "Gestao Igreja Eloas Whatsapp",
-        categoria: "comercio",
-        categoriaNome: "Comércio & Gestão Empresarial",
-        descricao: "Sistema completo em Dark Blue para Gestao Igreja Eloas Whatsapp. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
-        preco: "R$ 250,00 (Licença Única)",
-        video: "videos/Apresentacao_Gestao_Igreja_Eloas_WhatsApp.mp4"
-    },
-    {
         nome: "Eloa's Sistema Atelie Faccao Pro",
         categoria: "servicos",
         categoriaNome: "Prestação de Serviços & OS",
