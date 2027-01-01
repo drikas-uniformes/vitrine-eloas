@@ -8,6 +8,14 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloas Energia Solar & Projetos Pro",
+        categoria: "comercio",
+        categoriaNome: "Engenharia, Construção & Serviços ou Comércio & Gestão",
+        descricao: "Sistema completo em Dark Blue para Empresas de Energia Solar, Integradores Fotovoltaicos e Engenharia Elétrica. Simulador de Engenharia Solar com gráfico de Payback em 25 anos, Proposta Comercial em PDF A4, Controle de Unidades Consumidoras, Cronograma de Homologação em 6 etapas com fotos do telhado, Estoque com bip de código de barras, Financeiro, Impressão Térmica 58/80mm com QR Code PIX e Agenda automática de limpeza semestral. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Apresentacao_Eloas_Solar_Pro.mp4"
+    },
+{
         nome: "Eloa's AutoEscola & Despachante Pro 2026 — Gestão CFC & Documentação Veicular",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
