@@ -8,6 +8,14 @@ let modoAdminAtivo = false;
 
 const sistemas = [
 {
+        nome: "Eloa's Agro Pro - Gestão Agropecuária, Casa de Ração & PDV",
+        categoria: "comercio",
+        categoriaNome: "Varejo / PDV (ou Comércio / Estoque",
+        descricao: "Sistema completo em Dark Blue para Agropecuárias, Casas de Ração, Pet Shops, Clínicas Veterinárias, Lojas de Insumos Agrícolas e Produtores Rurais. PDV Balcão ultrarrápido com integração e autodetecção Plug & Play de Balança USB (Toledo, Filizola, Urano e Elgin), venda a granel por peso (Kg) ou por valor em R$ com baixa fracionada automática no estoque, conversão de sacos fechados para quilos, controle sanitário de lote, validade, princípio ativo e período de carência para vacinas e medicamentos, impressão térmica 58mm e 80mm com QR Code PIX dinâmico, cadastro de Produtores Rurais e Tutores Pet com busca automática de CEP, alertas de vacinas com disparo direto no WhatsApp, gerador de carnê completo em PDF A4 (com canhoto para assinatura e QR Code PIX), controle de entregas rurais e fluxo de caixa gerencial. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Video_Apresentacao_Eloas_Agro_Pro.mp4"
+    },
+{
         nome: "Eloas Dedetizadora & Controle de Pragas Pro",
         categoria: "os",
         categoriaNome: "Ordem de Serviço",
