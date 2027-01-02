@@ -7,7 +7,7 @@ let modoAdminAtivo = false;
 
 
 const sistemas = [
-{
+    {
         nome: "Eloa's Agro Pro - Gestão Agropecuária, Casa de Ração & PDV",
         categoria: "comercio",
         categoriaNome: "Varejo / PDV (ou Comércio / Estoque",
@@ -15,7 +15,7 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Video_Apresentacao_Eloas_Agro_Pro.mp4"
     },
-{
+    {
         nome: "Eloas Dedetizadora & Controle de Pragas Pro",
         categoria: "os",
         categoriaNome: "Ordem de Serviço",
@@ -23,7 +23,7 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Apresentacao_Eloas_Dedetizadora_Pro.mp4"
     },
-{
+    {
         nome: "Eloas Energia Solar & Projetos Pro",
         categoria: "comercio",
         categoriaNome: "Engenharia, Construção & Serviços ou Comércio & Gestão",
@@ -31,7 +31,7 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Video_Apresentacao_Eloas_Solar_Pro.mp4"
     },
-{
+    {
         nome: "Eloa's AutoEscola & Despachante Pro 2026 — Gestão CFC & Documentação Veicular",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
@@ -39,7 +39,7 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Video_Apresentacao_Eloas_AutoEscola_COMPLETO.mp4"
     },
-{
+    {
         nome: "Eloa's AutoEscola & Despachante Pro (2026)",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
@@ -454,14 +454,6 @@ const sistemas = [
         descricao: "Sistema completo em Dark Blue para Eloa's Assistencia Games Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/assistencia-games.mp4.mp4"
-    },
-    {
-        nome: "Eloa's Celular Mapeado Pro",
-        categoria: "comercio",
-        categoriaNome: "Comércio & Gestão Empresarial",
-        descricao: "Sistema completo em Dark Blue para Eloa's Celular Mapeado Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
-        preco: "R$ 250,00 (Licença Única)",
-        video: "videos/celular_mapeado.mp4"
     },
     {
         nome: "Eloas OS Game 3",
