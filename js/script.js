@@ -37,7 +37,7 @@ const sistemas = [
         categoriaNome: "Comércio & Gestão Empresarial",
         descricao: "Sistema completo em Dark Blue para Autoescolas (CFC), Instrutores de Trânsito e Despachantes Documentalistas. Adaptado à Lei 2026 (CNH sem aula teórica obrigatória), carteira de créditos de aulas práticas, agenda anti-conflito por instrutor e veículo, controle de frota e KM, OS de despachante (transferência, licenciamento, ATPV-e, multas) separando taxas DETRAN de honorários, recibo térmico 58/80mm com QR Code PIX e contratos/procurações em PDF A4. Sem mensalidade!",
         preco: "R$ 250,00 (Licença Única)",
-        video: "videos/Video_Apresentacao_Eloas_AutoEscola_COMPLETO.mp4"
+        video: "C:/Users/Andre/Desktop/Videos Apresentação/Video_Apresentacao_Eloas_AutoEscola_COMPLETO.mp4"
     },
     {
         nome: "Eloa's AutoEscola & Despachante Pro (2026)",
