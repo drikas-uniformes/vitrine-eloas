@@ -7,7 +7,7 @@ let modoAdminAtivo = false;
 
 
 const sistemas = [
-    {
+{
         nome: "Eloa's Agro Pro - Gestão Agropecuária, Casa de Ração & PDV",
         categoria: "comercio",
         categoriaNome: "Varejo / PDV (ou Comércio / Estoque",
@@ -15,7 +15,7 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Video_Apresentacao_Eloas_Agro_Pro.mp4"
     },
-    {
+{
         nome: "Eloas Dedetizadora & Controle de Pragas Pro",
         categoria: "os",
         categoriaNome: "Ordem de Serviço",
@@ -23,7 +23,7 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Apresentacao_Eloas_Dedetizadora_Pro.mp4"
     },
-    {
+{
         nome: "Eloas Energia Solar & Projetos Pro",
         categoria: "comercio",
         categoriaNome: "Engenharia, Construção & Serviços ou Comércio & Gestão",
@@ -31,15 +31,15 @@ const sistemas = [
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/Video_Apresentacao_Eloas_Solar_Pro.mp4"
     },
-    {
+{
         nome: "Eloa's AutoEscola & Despachante Pro 2026 — Gestão CFC & Documentação Veicular",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
         descricao: "Sistema completo em Dark Blue para Autoescolas (CFC), Instrutores de Trânsito e Despachantes Documentalistas. Adaptado à Lei 2026 (CNH sem aula teórica obrigatória), carteira de créditos de aulas práticas, agenda anti-conflito por instrutor e veículo, controle de frota e KM, OS de despachante (transferência, licenciamento, ATPV-e, multas) separando taxas DETRAN de honorários, recibo térmico 58/80mm com QR Code PIX e contratos/procurações em PDF A4. Sem mensalidade!",
         preco: "R$ 250,00 (Licença Única)",
-        video: "C:/Users/Andre/Desktop/Videos Apresentação/Video_Apresentacao_Eloas_AutoEscola_COMPLETO.mp4"
+        video: "videos/Video_Apresentacao_Eloas_AutoEscola_COMPLETO.mp4"
     },
-    {
+{
         nome: "Eloa's AutoEscola & Despachante Pro (2026)",
         categoria: "comercio",
         categoriaNome: "Comércio & Gestão Empresarial",
@@ -288,6 +288,14 @@ const sistemas = [
         video: "videos/Apresentacao_Eloas_TecPro.mp4"
     },
     {
+        nome: "Gestao Igreja Eloas Whatsapp",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Gestao Igreja Eloas Whatsapp. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/Apresentacao_Gestao_Igreja_Eloas_WhatsApp.mp4"
+    },
+    {
         nome: "Eloa's Sistema Atelie Faccao Pro",
         categoria: "servicos",
         categoriaNome: "Prestação de Serviços & OS",
@@ -446,6 +454,14 @@ const sistemas = [
         descricao: "Sistema completo em Dark Blue para Eloa's Assistencia Games Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
         preco: "R$ 250,00 (Licença Única)",
         video: "videos/assistencia-games.mp4.mp4"
+    },
+    {
+        nome: "Eloa's Celular Mapeado Pro",
+        categoria: "comercio",
+        categoriaNome: "Comércio & Gestão Empresarial",
+        descricao: "Sistema completo em Dark Blue para Eloa's Celular Mapeado Pro. Controle total, relatórios em PDF e cupom térmico com PIX. Sem mensalidade!",
+        preco: "R$ 250,00 (Licença Única)",
+        video: "videos/celular_mapeado.mp4"
     },
     {
         nome: "Eloas OS Game 3",
